@@ -1,0 +1,16 @@
+{
+  "reviewer": "assistant, not independent evaluation",
+  "scope": "Role access and narrative-to-claim traceability integration",
+  "tests_passed": 56,
+  "browser_checks": "Desktop and mobile passed; screenshots inspected",
+  "runs": {
+    "single": "2cb53bf7b248",
+    "multi": "ffb23209c991"
+  },
+  "remaining_limits": [
+    "Semantic entailment is not proven by claim links or exact quotes.",
+    "The multi-agent output has a financial-metadata warning and remains partial.",
+    "The two integration runs use different development cases and are not a comparison."
+  ],
+  "old_pilots": "unchanged"
+}

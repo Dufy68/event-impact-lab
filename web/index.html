@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Event Impact Lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><div class="header-inner"><div><p class="eyebrow">EVENT IMPACT LAB</p><h1>From event to evidence.</h1><p>Understand company exposure, possible effects and what remains uncertain.</p></div><a href="/pilot">Pilot comparison ↗</a></div></header>
+  <main>
+    <div class="workspace">
+      <aside class="panel input-panel">
+        <p class="eyebrow">START AN INVESTIGATION</p><h2>What changed?</h2>
+        <form id="form">
+          <label for="case">Start with an example</label><select id="case"></select>
+          <label for="event">Event or question</label><textarea id="event" required maxlength="4000"></textarea>
+          <label for="ticker">Company ticker</label><input id="ticker" required list="tickers" autocomplete="off" maxlength="20"><datalist id="tickers"><option value="NVDA">NVIDIA</option><option value="AMD">AMD</option></datalist>
+          <p class="hint" id="tickerHelp">Primary-source retrieval supports NVDA and AMD.</p>
+          <label for="cutoff">Assess using information available by</label><input type="datetime-local" id="cutoff" required step="1">
+          <label for="zone">Time zone</label><select id="zone"><option value="+08:00">Hong Kong / Shanghai (UTC+08:00)</option><option value="+00:00">UTC</option><option value="-04:00">UTC−04:00 (fixed offset)</option><option value="-05:00">UTC−05:00 (fixed offset)</option></select>
+          <p class="hint">Date-only sources become eligible the following UTC day. Fixed offsets do not adjust for daylight saving.</p>
+          <details class="advanced"><summary>Advanced settings</summary>
+            <label for="mode">Analysis method</label><select id="mode"><option value="preview">Offline evidence preview</option><option value="single">Single-agent assessment</option><option value="multi">Multi-agent assessment with review</option></select>
+            <p class="hint" id="modeHelp"></p>
+            <label class="check"><input type="checkbox" id="liveSources"> Retrieve additional primary documents</label><p class="hint">Limited SEC discovery and known issuer documents. News search and other markets are not connected.</p>
+            <p class="hint" id="config"></p>
+          </details>
+          <p class="method" id="method"></p><button type="submit" id="run">Preview evidence</button>
+          <div id="progress" class="progress" hidden aria-live="polite"><p id="busy"></p><p class="hint" id="elapsed"></p><ol id="steps"></ol></div>
+          <p id="error" class="error" role="alert" hidden></p>
+        </form>
+      </aside>
+      <div class="output"><section id="result" class="panel" aria-label="Investigation results"><div class="empty"><span class="empty-mark">↗</span><p class="eyebrow">YOUR ASSESSMENT STARTS HERE</p><h2>Follow the evidence.</h2><p>Choose an example to explore the sources, or run an AI assessment to investigate exposure and possible effects.</p><div class="empty-points"><span>01 · What happened</span><span>02 · Company exposure</span><span>03 · Possible effects</span></div><p class="hint">Research prototype · Outputs need source review</p></div></section></div>
+    </div>
+  </main>
+</body>
+</html>

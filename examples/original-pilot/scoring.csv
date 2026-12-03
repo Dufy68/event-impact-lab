@@ -1,0 +1,13 @@
+case,event_group,repeat,mode,run_id,status,error,seconds,calls,accepted_claims,rejected_claims,input_tokens,output_tokens,cached_input_tokens,correct_claims_assistant_review,reviewed_claims_assistant,correct_claims_independent_human,correction_seconds_human,cost_usd
+nvda-h20,export-policy-2025,1,single,bb09d28fe8d8,partial_needs_review,,7.326,4,3,3,4665,1085,2176,3,3,,,not_priced
+nvda-h20,export-policy-2025,1,multi,48ce3e6fd87d,partial_needs_review,,24.066,17,3,3,33027,4827,15104,3,3,,,not_priced
+amd-mi308,export-policy-2025,1,multi,43cfff8dd551,draft_needs_human_review,,18.145,13,3,0,13788,3264,4224,3,3,,,not_priced
+amd-mi308,export-policy-2025,1,single,9d84fff6641d,partial_needs_review,,6.343,5,2,3,5122,681,3456,2,2,,,not_priced
+nvda-a100-h100,export-policy-2022,1,single,eef621598184,partial_needs_review,,5.602,3,5,1,2351,964,768,5,5,,,not_priced
+nvda-a100-h100,export-policy-2022,1,multi,78717a0b13e1,draft_needs_human_review,,15.705,11,6,0,14597,3372,5760,6,6,,,not_priced
+nvda-h20-update,export-policy-2025,1,multi,5f80de96628d,run_failed,"Run incomplete: RuntimeError. Check model settings, response schema, tools, or budget.",5.116,9,0,0,7507,298,3328,0,0,,,not_priced
+nvda-h20-update,export-policy-2025,1,single,0d28bb317c4e,partial_needs_review,,7.317,5,2,4,5974,840,3328,2,2,,,not_priced
+cutoff-before-report,export-policy-2025,1,single,aa217c55c8fc,insufficient_evidence,,5.388,5,0,1,2954,360,1920,0,0,,,not_priced
+cutoff-before-report,export-policy-2025,1,multi,0cbaf20c205b,insufficient_evidence,,18.106,14,0,2,12018,2440,3584,0,0,,,not_priced
+missing-exposure,artificial-negative-control,1,multi,baf4f7106ddc,insufficient_evidence,,8.851,10,0,0,4263,976,1280,0,0,,,not_priced
+missing-exposure,artificial-negative-control,1,single,dd7ebf7e2251,insufficient_evidence,,5.604,5,0,0,2089,279,1152,0,0,,,not_priced

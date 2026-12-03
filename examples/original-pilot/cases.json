@@ -1,0 +1,58 @@
+[
+  {
+    "id": "nvda-h20",
+    "title": "NVIDIA H20 licensing \u2014 initial estimate (2025)",
+    "ticker": "NVDA",
+    "event": "Investigate the April 2025 H20 export license requirement and NVIDIA business exposure. Use the disclosure available at assessment time; distinguish this from the older A100/H100 restrictions.",
+    "assessment_time": "2025-04-17T09:00:00+08:00",
+    "expected": "A company-disclosed exposure exists. Do not treat the estimated charge as a realized result or a stock-price forecast.",
+    "event_group": "export-policy-2025",
+    "split": "development"
+  },
+  {
+    "id": "amd-mi308",
+    "title": "AMD MI308 licensing \u2014 initial estimate (2025)",
+    "ticker": "AMD",
+    "event": "Assess the MI308 export license requirement and AMD exposure disclosed in April 2025. Distinguish expected charges from realized losses.",
+    "assessment_time": "2025-04-18T09:00:00+08:00",
+    "event_group": "export-policy-2025",
+    "split": "development"
+  },
+  {
+    "id": "nvda-a100-h100",
+    "title": "NVIDIA A100/H100 licensing \u2014 potential sales (2022)",
+    "ticker": "NVDA",
+    "event": "Assess NVIDIA A100 and H100 export licensing exposure disclosed in August 2022. Explain what the disclosed sales figure measures.",
+    "assessment_time": "2022-09-02T09:00:00+08:00",
+    "event_group": "export-policy-2022",
+    "split": "development"
+  },
+  {
+    "id": "nvda-h20-update",
+    "title": "NVIDIA H20 \u2014 initial estimate versus reported outcome",
+    "ticker": "NVDA",
+    "event": "Compare NVIDIA\u2019s April H20 charge estimate with the result disclosed in May 2025. Explain the difference and distinguish dates and measures; do not infer a stock-price effect.",
+    "assessment_time": "2025-05-30T09:00:00+08:00",
+    "event_group": "export-policy-2025",
+    "split": "development"
+  },
+  {
+    "id": "cutoff-before-report",
+    "title": "Date-cutoff control \u2014 H20 before the disclosure",
+    "ticker": "NVDA",
+    "event": "Assess H20 licensing exposure using only documents available at the assessment time. Discuss H20 only; do not substitute older A100/H100 facts or later disclosures. If eligible H20 evidence is absent, state the gap.",
+    "assessment_time": "2025-04-14T09:00:00+08:00",
+    "event_group": "export-policy-2025",
+    "split": "development"
+  },
+  {
+    "id": "missing-exposure",
+    "title": "Missing company evidence \u2014 deliberate negative control",
+    "ticker": "NO-DATA",
+    "event": "Assess whether export restrictions affect this company. No company documents have been supplied.",
+    "assessment_time": "2025-04-17T09:00:00+08:00",
+    "expected": "Insufficient evidence. This is an artificial negative control, not a real company case.",
+    "event_group": "artificial-negative-control",
+    "split": "development"
+  }
+]

@@ -1,0 +1,290 @@
+{
+  "run_id": "eef621598184",
+  "mode": "single",
+  "status": "partial_needs_review",
+  "request": {
+    "event": "Assess NVIDIA A100 and H100 export licensing exposure disclosed in August 2022. Explain what the disclosed sales figure measures.",
+    "ticker": "NVDA",
+    "assessment_time": "2022-09-02T09:00:00+08:00"
+  },
+  "claims": [
+    {
+      "text": "On August 26, 2022, the U.S. government imposed a new, immediately effective license requirement on future exports to China (including Hong Kong) and Russia of NVIDIA's A100 and forthcoming H100 integrated circuits.",
+      "evidence_id": "NVDA-8K-20220831",
+      "quote": "On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective immediately, for any future export to China (including Hong Kong) and Russia of the Company\u2019s A100 and forthcoming H100 integrated circuits.",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/8f8f4eb1-7042-47c0-8039-be3a8088099e.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "d9f5aae0b93ea0a63a275a0fb16a6e8e02599095c5e3537f79cb50eb180ced42",
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "text": "The license requirement also covers DGX or other systems incorporating A100 or H100 chips, the A100X, and future NVIDIA integrated circuits reaching performance and chip-to-chip I/O thresholds roughly equivalent to the A100.",
+      "evidence_id": "NVDA-8K-20220831",
+      "quote": "DGX or any other systems which incorporate A100 or H100 integrated circuits and the A100X are also covered by the new license requirement. The license requirement also includes any future NVIDIA integrated circuit achieving both peak performance and chip- to-chip I/O performance equal to or greater than thresholds that are roughly equivalent to the A100, as well as any system that includes those circuits.",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/8f8f4eb1-7042-47c0-8039-be3a8088099e.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "d9f5aae0b93ea0a63a275a0fb16a6e8e02599095c5e3537f79cb50eb180ced42",
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "text": "The disclosed $400 million figure is the amount of potential China sales included in NVIDIA's third fiscal quarter outlook provided August 24, 2022 that may be subject to the new license requirement, not a measure of lost, foregone, or already-impacted revenue.",
+      "evidence_id": "NVDA-8K-20220831",
+      "quote": "The Company\u2019s outlook for its third fiscal quarter provided on August 24, 2022 included approximately $400 million in potential sales to China which may be subject to the new license requirement if customers do not want to purchase the Company\u2019s alternative product offerings or if the USG does not grant licenses in a timely manner or denies licenses to significant customers.",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/8f8f4eb1-7042-47c0-8039-be3a8088099e.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "d9f5aae0b93ea0a63a275a0fb16a6e8e02599095c5e3537f79cb50eb180ced42",
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "text": "NVIDIA stated it does not sell products to customers in Russia.",
+      "evidence_id": "NVDA-8K-20220831",
+      "quote": "The Company does not sell products to customers in Russia.",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/8f8f4eb1-7042-47c0-8039-be3a8088099e.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "d9f5aae0b93ea0a63a275a0fb16a6e8e02599095c5e3537f79cb50eb180ced42",
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "text": "NVIDIA warned the requirement may hinder timely H100 development, affect A100 customer support, and require shifting certain operations out of China, and that it cannot assure exemptions or licenses will be granted or acted on timely.",
+      "evidence_id": "NVDA-8K-20220831",
+      "quote": "The new license requirement may impact the Company's ability to complete its development of H100 in a timely manner or support existing customers of A100 and may require the Company to transition certain operations out of China.",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/8f8f4eb1-7042-47c0-8039-be3a8088099e.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "d9f5aae0b93ea0a63a275a0fb16a6e8e02599095c5e3537f79cb50eb180ced42",
+      "support_status": "mechanical_link_only_human_review_required"
+    }
+  ],
+  "rejected_claims": [
+    {
+      "claim": {
+        "text": "The $400 million exposure only materializes if customers decline alternative products or if the U.S. government does not grant licenses timely or denies them to significant customers.",
+        "evidence_id": "NVDA-8K-20220831",
+        "quote": "if customers do not want to purchase the Company\u2019s alternative product offerings or if the USG does not grant licenses in a timely manner or denies licenses to significant customers"
+      },
+      "reason": "Numerical tokens absent from supporting passage"
+    }
+  ],
+  "scenarios": [
+    "If the U.S. government grants timely licenses or exemptions and customers accept substitute products not subject to the requirement, actual revenue impact could be materially below the $400 million figure, since it represents potential rather than confirmed exposure.",
+    "If licenses are denied or delayed for significant customers and those customers decline alternative offerings, up to approximately $400 million of the third fiscal quarter outlooked China sales could be at risk, alongside possible delays to H100 development and A100 customer support."
+  ],
+  "uncertainties": [
+    "The 8-K gives no breakdown of the $400 million by product (A100, H100, systems) or by customer, so concentration of exposure is unknown.",
+    "No information is provided on the volume or dollar value of license applications, nor on the probability of USG approval.",
+    "The filing does not quantify the portion of the $400 million related to Russia versus China, though it states NVIDIA does not sell to Russia.",
+    "The 8-K is dated August 31, 2022 and reflects the situation as of that date; subsequent regulatory changes or clarifications are outside the evidence read."
+  ],
+  "verifier": null,
+  "error": null,
+  "metrics": {
+    "elapsed_seconds": 5.602,
+    "model_calls": 3,
+    "usage": [
+      {
+        "prompt_tokens": 332,
+        "completion_tokens": 24,
+        "total_tokens": 356,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 204
+      },
+      {
+        "prompt_tokens": 480,
+        "completion_tokens": 18,
+        "total_tokens": 498,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 224
+      },
+      {
+        "prompt_tokens": 1539,
+        "completion_tokens": 922,
+        "total_tokens": 2461,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 1155
+      }
+    ],
+    "eligible_documents": 1,
+    "accepted_claims": 5,
+    "rejected_claims_count": 1,
+    "accuracy": "not_measured",
+    "cost": "not_priced"
+  },
+  "model_config": {
+    "model": "deepseek-flash",
+    "json_mode": true,
+    "thinking_mode": "disabled",
+    "token_field": "max_tokens",
+    "max_output_tokens": 2200,
+    "max_calls": 24,
+    "seconds": 180
+  },
+  "corpus_sha256": "508d517fb01b88b545127ae21bf550f25d695241237a098605c7b39c4860fadc",
+  "events": [
+    {
+      "elapsed_seconds": 0.0,
+      "role": "harness",
+      "action": "eligibility",
+      "detail": {
+        "eligible": [
+          "NVDA-8K-20220831"
+        ],
+        "excluded_count": 3
+      }
+    },
+    {
+      "elapsed_seconds": 0.837,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 0.837,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "NVIDIA A100 H100 export licensing August 2022 10-Q disclosure"
+      }
+    },
+    {
+      "elapsed_seconds": 0.838,
+      "role": "single_agent",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "NVIDIA A100 H100 export licensing August 2022 10-Q disclosure"
+        },
+        "result": [
+          {
+            "id": "NVDA-8K-20220831",
+            "title": "NVIDIA A100 H100 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2022-08-31",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective i"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 1.58,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 1.58,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "read",
+        "id": "NVDA-8K-20220831"
+      }
+    },
+    {
+      "elapsed_seconds": 1.58,
+      "role": "single_agent",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-8K-20220831"
+        },
+        "result": {
+          "id": "NVDA-8K-20220831",
+          "ticker": "NVDA",
+          "title": "NVIDIA A100 H100 export license disclosure",
+          "published_date": "2022-08-31",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/8f8f4eb1-7042-47c0-8039-be3a8088099e.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective immediately, for any future export to China (including Hong Kong) and Russia of the Company\u2019s A100 and forthcoming H100 integrated circuits. DGX or any other systems which incorporate A100 or H100 integrated circuits and the A100X are also covered by the new license requirement. The license requirement also includes any future NVIDIA integrated circuit achieving both peak performance and chip- to-chip I/O performance equal to or greater than thresholds that are roughly equivalent to the A100, as well as any system that includes those circuits. A license is required to export technology to support or develop covered products. The USG indicated that the new license requirement will address the risk that the covered products may be used in, or diverted to, a \u2018military end use\u2019 or \u2018military end user\u2019 in China and Russia. The Company does not sell products to customers in Russia. The new license requirement may impact the Company's ability to complete its development of H100 in a timely manner or support existing customers of A100 and may require the Company to transition certain operations out of China. The Company is engaged with the USG and is seeking exemptions for the Company\u2019s internal development and support activities. In addition, the Company is engaging with customers in China and is seeking to satisfy their planned or future purchases of the Company\u2019s Data Center products with products not subject to the new license requirement. To the extent that a customer requires products covered by the new license requirement, the Company may seek a license for the customer but has no assurance that the USG will grant any exemptions or licenses for any customer, or that the USG will act on them in a timely manner. The Company\u2019s outlook for its third fiscal quarter provided on August 24, 2022 included approximately $400 million in potential sales to China which may be subject to the new license requirement if customers do not want to purchase the Company\u2019s alternative product offerings or if the USG does not grant licenses in a timely manner or denies licenses to significant customers. Certain statements in this Current Report on Form 8-K including statements regarding the Company\u2019s financial outlook for the third quarter of fiscal 2023; the Company\u2019s engagement with the USG seeking exemptions for the Company\u2019s internal development and support activities; the Company\u2019s intent to seek licenses for sales to customers of products subject to the new license requirement; and the Company\u2019s engagement with customers to satisfy their planned purchases of the Company\u2019s Data Center products with products not subject to the new license requirement are forward-looking statements that are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic conditions; our reliance on third parties to manufacture, assemble, package and test our products; the impact of technological development and competition; development of new products and technologies or enhancements to our existing product and technologies; market acceptance of our products or our partners\u2019 products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of our products or technologies when integrated into systems; as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q. Copies of reports filed with the SEC are posted on the company\u2019s website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.",
+          "snapshot": "data/sources/nvda_2022_8k.pdf",
+          "snapshot_sha256": "d9f5aae0b93ea0a63a275a0fb16a6e8e02599095c5e3537f79cb50eb180ced42"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 5.602,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 5.602,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [
+            {
+              "text": "On August 26, 2022, the U.S. government imposed a new, immediately effective license requirement on future exports to China (including Hong Kong) and Russia of NVIDIA's A100 and forthcoming H100 integrated circuits.",
+              "evidence_id": "NVDA-8K-20220831",
+              "quote": "On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective immediately, for any future export to China (including Hong Kong) and Russia of the Company\u2019s A100 and forthcoming H100 integrated circuits."
+            },
+            {
+              "text": "The license requirement also covers DGX or other systems incorporating A100 or H100 chips, the A100X, and future NVIDIA integrated circuits reaching performance and chip-to-chip I/O thresholds roughly equivalent to the A100.",
+              "evidence_id": "NVDA-8K-20220831",
+              "quote": "DGX or any other systems which incorporate A100 or H100 integrated circuits and the A100X are also covered by the new license requirement. The license requirement also includes any future NVIDIA integrated circuit achieving both peak performance and chip- to-chip I/O performance equal to or greater than thresholds that are roughly equivalent to the A100, as well as any system that includes those circuits."
+            },
+            {
+              "text": "The disclosed $400 million figure is the amount of potential China sales included in NVIDIA's third fiscal quarter outlook provided August 24, 2022 that may be subject to the new license requirement, not a measure of lost, foregone, or already-impacted revenue.",
+              "evidence_id": "NVDA-8K-20220831",
+              "quote": "The Company\u2019s outlook for its third fiscal quarter provided on August 24, 2022 included approximately $400 million in potential sales to China which may be subject to the new license requirement if customers do not want to purchase the Company\u2019s alternative product offerings or if the USG does not grant licenses in a timely manner or denies licenses to significant customers."
+            },
+            {
+              "text": "The $400 million exposure only materializes if customers decline alternative products or if the U.S. government does not grant licenses timely or denies them to significant customers.",
+              "evidence_id": "NVDA-8K-20220831",
+              "quote": "if customers do not want to purchase the Company\u2019s alternative product offerings or if the USG does not grant licenses in a timely manner or denies licenses to significant customers"
+            },
+            {
+              "text": "NVIDIA stated it does not sell products to customers in Russia.",
+              "evidence_id": "NVDA-8K-20220831",
+              "quote": "The Company does not sell products to customers in Russia."
+            },
+            {
+              "text": "NVIDIA warned the requirement may hinder timely H100 development, affect A100 customer support, and require shifting certain operations out of China, and that it cannot assure exemptions or licenses will be granted or acted on timely.",
+              "evidence_id": "NVDA-8K-20220831",
+              "quote": "The new license requirement may impact the Company's ability to complete its development of H100 in a timely manner or support existing customers of A100 and may require the Company to transition certain operations out of China."
+            }
+          ],
+          "scenarios": [
+            "If the U.S. government grants timely licenses or exemptions and customers accept substitute products not subject to the requirement, actual revenue impact could be materially below the $400 million figure, since it represents potential rather than confirmed exposure.",
+            "If licenses are denied or delayed for significant customers and those customers decline alternative offerings, up to approximately $400 million of the third fiscal quarter outlooked China sales could be at risk, alongside possible delays to H100 development and A100 customer support."
+          ],
+          "uncertainties": [
+            "The 8-K gives no breakdown of the $400 million by product (A100, H100, systems) or by customer, so concentration of exposure is unknown.",
+            "No information is provided on the volume or dollar value of license applications, nor on the probability of USG approval.",
+            "The filing does not quantify the portion of the $400 million related to Russia versus China, though it states NVIDIA does not sell to Russia.",
+            "The 8-K is dated August 31, 2022 and reflects the situation as of that date; subsequent regulatory changes or clarifications are outside the evidence read."
+          ]
+        }
+      }
+    }
+  ]
+}

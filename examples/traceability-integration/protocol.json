@@ -1,0 +1,21 @@
+{
+  "purpose": "Schema 3 live integration, not a comparative benchmark",
+  "code_hashes": {
+    "lab.py": "246a3f2d3085b37d16532ee38ca1c96973003f9e3957251625ce9f79fb398f86",
+    "agent_runtime.py": "9d66b8b522d242c65b135be50528406d3e4073aecea33e7247ec2017759e158b",
+    "roles.py": "b84be2d9afb3e0e066e940d1e6ec999053f27099c10237f1996c5b3b2310734f",
+    "model_client.py": "169d323b75989854b42fd7335aa539e1cc5ddf1886c0e5b355366d22fd912810",
+    "evidence_store.py": "f654363f914c8b59d75c29c11434c06b35ab36beb9832b4e09081b7adc296075",
+    "validation.py": "08647312e2005d853bb2e225903303b7e61823a5ec6f85c71f418d6550b086fd",
+    "evidence.py": "6585aa641b51d7dc3b2faeef3ec41570508a4918d67266fd4b04793a462c2453",
+    "reporting.py": "107a364b6efea881d3fadc0d75971e6ab8b06ee16ca4757d099837105f1125dc",
+    "sources.py": "fe0ec1056430b5721d307e426253f7715f20e6e5c688947cbb39d8a897b21d4d",
+    "deepseek.py": "41dc601d50dd581e6442d464ce043853c428beb46e0f6adc3d6c0d3ef1e18ab6"
+  },
+  "source_mode": "registered local PDFs",
+  "modes_and_cases": {
+    "single": "nvda-h20",
+    "multi": "nvda-h20-update"
+  },
+  "human_accuracy": "not measured"
+}

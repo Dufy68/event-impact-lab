@@ -1,0 +1,2 @@
+# Optional: only needed for PDF extraction/import.
+pypdf>=5,<7

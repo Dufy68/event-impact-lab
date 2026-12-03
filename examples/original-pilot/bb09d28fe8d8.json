@@ -1,0 +1,347 @@
+{
+  "run_id": "bb09d28fe8d8",
+  "mode": "single",
+  "status": "partial_needs_review",
+  "request": {
+    "event": "Investigate the April 2025 H20 export license requirement and NVIDIA business exposure. Use the disclosure available at assessment time; distinguish this from the older A100/H100 restrictions.",
+    "ticker": "NVDA",
+    "assessment_time": "2025-04-17T09:00:00+08:00"
+  },
+  "claims": [
+    {
+      "text": "On April 9, 2025, the U.S. government informed NVIDIA that a license is required to export H20 integrated circuits (and circuits meeting H20's memory-bandwidth, interconnect-bandwidth, or combined thresholds) to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein.",
+      "evidence_id": "NVDA-8K-20250415",
+      "quote": "On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of the Company\u2019s H20 integrated circuits and any other circuits achieving the H20\u2019s memory bandwidth, interconnect bandwidth, or combination thereof.",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "b25fb3a80890ec240935b7b70e68764d9bf3af0b1f9456b1b01f18e1072faea3",
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "text": "The older August 2022 restriction was a separate, earlier action: it imposed a license requirement effective immediately for future exports to China (including Hong Kong) and Russia of A100 and forthcoming H100 circuits and DGX systems incorporating them, addressing 'military end use' or 'military end user' risk in China and Russia.",
+      "evidence_id": "NVDA-8K-20220831",
+      "quote": "On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective immediately, for any future export to China (including Hong Kong) and Russia of the Company\u2019s A100 and forthcoming H100 integrated circuits.",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/8f8f4eb1-7042-47c0-8039-be3a8088099e.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "d9f5aae0b93ea0a63a275a0fb16a6e8e02599095c5e3537f79cb50eb180ced42",
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "text": "The 2022 disclosure stated NVIDIA's third fiscal quarter outlook included approximately $400 million in potential China sales that may be subject to the new license requirement, and noted no assurance that the U.S. government would grant exemptions or licenses.",
+      "evidence_id": "NVDA-8K-20220831",
+      "quote": "The Company\u2019s outlook for its third fiscal quarter provided on August 24, 2022 included approximately $400 million in potential sales to China which may be subject to the new license requirement if customers do not want to purchase the Company\u2019s alternative product offerings or if the USG does not grant licenses in a timely manner or denies licenses to significant customers.",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/8f8f4eb1-7042-47c0-8039-be3a8088099e.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "d9f5aae0b93ea0a63a275a0fb16a6e8e02599095c5e3537f79cb50eb180ced42",
+      "support_status": "mechanical_link_only_human_review_required"
+    }
+  ],
+  "rejected_claims": [
+    {
+      "claim": {
+        "text": "The U.S. government stated the H20 license requirement addresses the risk that the covered products may be used in, or diverted to, a supercomputer in China.",
+        "evidence_id": "NVDA-8K-20250415",
+        "quote": "The USG indicated that the license requirement addresses the risk that the covered products may be used in, or diverted to, a supercomputer in China."
+      },
+      "reason": "Numerical tokens absent from supporting passage"
+    },
+    {
+      "claim": {
+        "text": "On April 14, 2025, the U.S. government told NVIDIA the H20 license requirement will be in effect for the indefinite future.",
+        "evidence_id": "NVDA-8K-20250415",
+        "quote": "On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future."
+      },
+      "reason": "Numerical tokens absent from supporting passage"
+    },
+    {
+      "claim": {
+        "text": "NVIDIA expected its first quarter of fiscal 2026 (ending April 27, 2025) to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+        "evidence_id": "NVDA-8K-20250415",
+        "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves."
+      },
+      "reason": "Numerical tokens absent from supporting passage"
+    }
+  ],
+  "scenarios": [
+    "If the H20 license requirement is enforced broadly with limited license grants, NVIDIA's China data-center revenue for H20-class products could be materially reduced beyond the disclosed first-quarter charges, with unquantified effects on subsequent quarters.",
+    "If licenses are granted selectively or customers shift to non-covered alternative products, some H20-related revenue could be preserved, but the timing and scope of any such substitution are not established in the available disclosures."
+  ],
+  "uncertainties": [
+    "The disclosure provides no full-period revenue figure attributable to H20 products; the $5.5 billion is a charge estimate, not a revenue or profit-impact total.",
+    "No information is available in the cited disclosures on license approval likelihood, approval volume, or processing timelines.",
+    "The April 2025 H20 action and the August 2022 A100/H100 action target different products, geographies, and stated rationales; they should not be conflated, and no disclosure reconciles their combined impact.",
+    "No updated guidance or management commentary beyond the April 15, 2025 8-K is included in the available evidence, so the effect on full fiscal 2026 results cannot be established."
+  ],
+  "verifier": null,
+  "error": null,
+  "metrics": {
+    "elapsed_seconds": 7.326,
+    "model_calls": 4,
+    "usage": [
+      {
+        "prompt_tokens": 342,
+        "completion_tokens": 23,
+        "total_tokens": 365,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 214
+      },
+      {
+        "prompt_tokens": 600,
+        "completion_tokens": 20,
+        "total_tokens": 620,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 344
+      },
+      {
+        "prompt_tokens": 1332,
+        "completion_tokens": 20,
+        "total_tokens": 1352,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 820
+      },
+      {
+        "prompt_tokens": 2391,
+        "completion_tokens": 1022,
+        "total_tokens": 3413,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 1111
+      }
+    ],
+    "eligible_documents": 2,
+    "accepted_claims": 3,
+    "rejected_claims_count": 3,
+    "accuracy": "not_measured",
+    "cost": "not_priced"
+  },
+  "model_config": {
+    "model": "deepseek-flash",
+    "json_mode": true,
+    "thinking_mode": "disabled",
+    "token_field": "max_tokens",
+    "max_output_tokens": 2200,
+    "max_calls": 24,
+    "seconds": 180
+  },
+  "corpus_sha256": "508d517fb01b88b545127ae21bf550f25d695241237a098605c7b39c4860fadc",
+  "events": [
+    {
+      "elapsed_seconds": 0.0,
+      "role": "harness",
+      "action": "eligibility",
+      "detail": {
+        "eligible": [
+          "NVDA-8K-20250415",
+          "NVDA-8K-20220831"
+        ],
+        "excluded_count": 2
+      }
+    },
+    {
+      "elapsed_seconds": 0.73,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 0.731,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "NVIDIA H20 export license requirement April 2025 8-K disclosure"
+      }
+    },
+    {
+      "elapsed_seconds": 0.732,
+      "role": "single_agent",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "NVIDIA H20 export license requirement April 2025 8-K disclosure"
+        },
+        "result": [
+          {
+            "id": "NVDA-8K-20250415",
+            "title": "NVIDIA H20 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2025-04-15",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events. On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including H"
+          },
+          {
+            "id": "NVDA-8K-20220831",
+            "title": "NVIDIA A100 H100 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2022-08-31",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective i"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 1.313,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 1.313,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "read",
+        "id": "NVDA-8K-20250415"
+      }
+    },
+    {
+      "elapsed_seconds": 1.313,
+      "role": "single_agent",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-8K-20250415"
+        },
+        "result": {
+          "id": "NVDA-8K-20250415",
+          "ticker": "NVDA",
+          "title": "NVIDIA H20 export license disclosure",
+          "published_date": "2025-04-15",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events. On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of the Company\u2019s H20 integrated circuits and any other circuits achieving the H20\u2019s memory bandwidth, interconnect bandwidth, or combination thereof. The USG indicated that the license requirement addresses the risk that the covered products may be used in, or diverted to, a supercomputer in China. On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future. The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025. First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves. Certain statements in this Current Report on Form 8-K including statements regarding the USG\u2019s intentions and the impact of the license requirement on the Company\u2019s first quarter financial results are forward-looking statements that are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic conditions; our reliance on third parties to manufacture, assemble, package and test our products; the impact of technological development and competition; development of new products and technologies or enhancements to our existing product and technologies; market acceptance of our products or our partners\u2019 products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of our products or technologies when integrated into systems; as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q. Copies of reports filed with the SEC are posted on the company\u2019s website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.",
+          "snapshot": "data/sources/nvda_2025_8k.pdf",
+          "snapshot_sha256": "b25fb3a80890ec240935b7b70e68764d9bf3af0b1f9456b1b01f18e1072faea3"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 2.855,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 2.855,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "read",
+        "id": "NVDA-8K-20220831"
+      }
+    },
+    {
+      "elapsed_seconds": 2.855,
+      "role": "single_agent",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-8K-20220831"
+        },
+        "result": {
+          "id": "NVDA-8K-20220831",
+          "ticker": "NVDA",
+          "title": "NVIDIA A100 H100 export license disclosure",
+          "published_date": "2022-08-31",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/8f8f4eb1-7042-47c0-8039-be3a8088099e.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective immediately, for any future export to China (including Hong Kong) and Russia of the Company\u2019s A100 and forthcoming H100 integrated circuits. DGX or any other systems which incorporate A100 or H100 integrated circuits and the A100X are also covered by the new license requirement. The license requirement also includes any future NVIDIA integrated circuit achieving both peak performance and chip- to-chip I/O performance equal to or greater than thresholds that are roughly equivalent to the A100, as well as any system that includes those circuits. A license is required to export technology to support or develop covered products. The USG indicated that the new license requirement will address the risk that the covered products may be used in, or diverted to, a \u2018military end use\u2019 or \u2018military end user\u2019 in China and Russia. The Company does not sell products to customers in Russia. The new license requirement may impact the Company's ability to complete its development of H100 in a timely manner or support existing customers of A100 and may require the Company to transition certain operations out of China. The Company is engaged with the USG and is seeking exemptions for the Company\u2019s internal development and support activities. In addition, the Company is engaging with customers in China and is seeking to satisfy their planned or future purchases of the Company\u2019s Data Center products with products not subject to the new license requirement. To the extent that a customer requires products covered by the new license requirement, the Company may seek a license for the customer but has no assurance that the USG will grant any exemptions or licenses for any customer, or that the USG will act on them in a timely manner. The Company\u2019s outlook for its third fiscal quarter provided on August 24, 2022 included approximately $400 million in potential sales to China which may be subject to the new license requirement if customers do not want to purchase the Company\u2019s alternative product offerings or if the USG does not grant licenses in a timely manner or denies licenses to significant customers. Certain statements in this Current Report on Form 8-K including statements regarding the Company\u2019s financial outlook for the third quarter of fiscal 2023; the Company\u2019s engagement with the USG seeking exemptions for the Company\u2019s internal development and support activities; the Company\u2019s intent to seek licenses for sales to customers of products subject to the new license requirement; and the Company\u2019s engagement with customers to satisfy their planned purchases of the Company\u2019s Data Center products with products not subject to the new license requirement are forward-looking statements that are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic conditions; our reliance on third parties to manufacture, assemble, package and test our products; the impact of technological development and competition; development of new products and technologies or enhancements to our existing product and technologies; market acceptance of our products or our partners\u2019 products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of our products or technologies when integrated into systems; as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q. Copies of reports filed with the SEC are posted on the company\u2019s website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.",
+          "snapshot": "data/sources/nvda_2022_8k.pdf",
+          "snapshot_sha256": "d9f5aae0b93ea0a63a275a0fb16a6e8e02599095c5e3537f79cb50eb180ced42"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 7.325,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 7.326,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [
+            {
+              "text": "On April 9, 2025, the U.S. government informed NVIDIA that a license is required to export H20 integrated circuits (and circuits meeting H20's memory-bandwidth, interconnect-bandwidth, or combined thresholds) to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein.",
+              "evidence_id": "NVDA-8K-20250415",
+              "quote": "On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of the Company\u2019s H20 integrated circuits and any other circuits achieving the H20\u2019s memory bandwidth, interconnect bandwidth, or combination thereof."
+            },
+            {
+              "text": "The U.S. government stated the H20 license requirement addresses the risk that the covered products may be used in, or diverted to, a supercomputer in China.",
+              "evidence_id": "NVDA-8K-20250415",
+              "quote": "The USG indicated that the license requirement addresses the risk that the covered products may be used in, or diverted to, a supercomputer in China."
+            },
+            {
+              "text": "On April 14, 2025, the U.S. government told NVIDIA the H20 license requirement will be in effect for the indefinite future.",
+              "evidence_id": "NVDA-8K-20250415",
+              "quote": "On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future."
+            },
+            {
+              "text": "NVIDIA expected its first quarter of fiscal 2026 (ending April 27, 2025) to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+              "evidence_id": "NVDA-8K-20250415",
+              "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves."
+            },
+            {
+              "text": "The older August 2022 restriction was a separate, earlier action: it imposed a license requirement effective immediately for future exports to China (including Hong Kong) and Russia of A100 and forthcoming H100 circuits and DGX systems incorporating them, addressing 'military end use' or 'military end user' risk in China and Russia.",
+              "evidence_id": "NVDA-8K-20220831",
+              "quote": "On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective immediately, for any future export to China (including Hong Kong) and Russia of the Company\u2019s A100 and forthcoming H100 integrated circuits."
+            },
+            {
+              "text": "The 2022 disclosure stated NVIDIA's third fiscal quarter outlook included approximately $400 million in potential China sales that may be subject to the new license requirement, and noted no assurance that the U.S. government would grant exemptions or licenses.",
+              "evidence_id": "NVDA-8K-20220831",
+              "quote": "The Company\u2019s outlook for its third fiscal quarter provided on August 24, 2022 included approximately $400 million in potential sales to China which may be subject to the new license requirement if customers do not want to purchase the Company\u2019s alternative product offerings or if the USG does not grant licenses in a timely manner or denies licenses to significant customers."
+            }
+          ],
+          "scenarios": [
+            "If the H20 license requirement is enforced broadly with limited license grants, NVIDIA's China data-center revenue for H20-class products could be materially reduced beyond the disclosed first-quarter charges, with unquantified effects on subsequent quarters.",
+            "If licenses are granted selectively or customers shift to non-covered alternative products, some H20-related revenue could be preserved, but the timing and scope of any such substitution are not established in the available disclosures."
+          ],
+          "uncertainties": [
+            "The disclosure provides no full-period revenue figure attributable to H20 products; the $5.5 billion is a charge estimate, not a revenue or profit-impact total.",
+            "No information is available in the cited disclosures on license approval likelihood, approval volume, or processing timelines.",
+            "The April 2025 H20 action and the August 2022 A100/H100 action target different products, geographies, and stated rationales; they should not be conflated, and no disclosure reconciles their combined impact.",
+            "No updated guidance or management commentary beyond the April 15, 2025 8-K is included in the available evidence, so the effect on full fiscal 2026 results cannot be established."
+          ]
+        }
+      }
+    }
+  ]
+}

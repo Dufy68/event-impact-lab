@@ -1,0 +1,34 @@
+ NVIDIA CORPORATION 
+ RECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES 
+ (In millions, except per share data) 
+ (Unaudited) 
+  Three Months Ended
+  April 27, January 26, April 28,
+  2025 2025 2024
+GAAP cost of revenue $ 17,394 $ 10,608 $ 5,638 
+GAAP gross profit $ 26,668 $ 28,723 $ 20,406 
+  GAAP gross margin  60.5 %  73.0 %  78.4 %
+Acquisition-related and other costs (A)  123  118  119 
+Stock-based compensation expense (B)  64  53  36 
+Other  3  —  (1) 
+Non-GAAP cost of revenue $ 17,204 $ 10,437 $ 5,484 
+Non-GAAP gross profit $ 26,858 $ 28,894 $ 20,560 
+  Non-GAAP gross margin  61.0 %  73.5 %  78.9 %
+GAAP operating expenses $ 5,030 $ 4,689 $ 3,497 
+Stock-based compensation expense (B)  (1,410)  (1,268)  (975) 
+Acquisition-related and other costs (A)  (37)  (43)  (21) 
+Non-GAAP operating expenses $ 3,583 $ 3,378 $ 2,501 
+GAAP operating income $ 21,638 $ 24,034 $ 16,909 
+Total impact of non-GAAP adjustments to 
+operating income  1,637  1,482  1,150 
+Non-GAAP operating income $ 23,275 $ 25,516 $ 18,059 
+GAAP total other income (expense), net $ 272 $ 1,183 $ 370 
+(Gains) losses from non-marketable equity 
+securities and publicly-held equity securities, net  175  (727)  (69) 
+Interest expense related to amortization of debt 
+discount  1  1  1 
+Non-GAAP total other income (expense), net $ 448 $ 457 $ 302 
+GAAP net income $ 18,775 $ 22,091 $ 14,881 
+Total pre-tax impact of non-GAAP adjustments  1,813  756  1,082 
+Income tax impact of non-GAAP adjustments (C)  (694)  (781)  (725) 
+Non-GAAP net income $ 19,894 $ 22,066 $ 15,238 

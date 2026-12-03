@@ -1,0 +1,43 @@
+Gross Margin
+GAAP and non-GAAP gross margins for the first quarter decreased from a year ago and sequentially, 
+primarily due to a $4.5 billion charge associated with H20 excess inventory and purchase obligations 
+and the initial ramp of more sophisticated systems within Data Center.
+Expenses
+GAAP operating expenses for the first quarter were up 44% from a year ago and up 7% sequentially, 
+and non-GAAP operating expenses were up 43% from a year ago and up 6% sequentially. The year-on-
+year increases were primarily driven by higher compensation and benefits expenses due to employee 
+growth and compensation increases, and compute, infrastructure and engineering development 
+costs for new product introductions. The sequential increases were primarily driven by higher 
+compensation and benefits due to compensation increases and employee growth.
+Other Income & Expense and Income Tax
+GAAP other income and expense (OI&E) includes interest income, interest expense, and non-
+marketable and publicly-held equity securities gains or losses. Non-GAAP OI&E excludes non-
+marketable and publicly-held equity securities gains or losses.
+Interest income for the first quarter was $515 million, up from a year ago and sequentially, reflecting 
+growth in cash, cash equivalents, and marketable securities. Net losses for the first quarter were 
+$175 million, driven by losses in publicly-held equity securities, partially offset by gains in non-
+marketable securities.
+GAAP effective tax rate for the first quarter was 14.3%, an increase from a year ago reflecting a 
+lower stock-based compensation tax benefit, partially offset by a higher foreign-derived intangible 
+income deduction tax benefit. Non-GAAP effective tax rate for the first quarter was 16.1%.
+Balance Sheet and Cash Flow
+Cash, cash equivalents and marketable securities were $53.7 billion, up from $31.4 billion a year ago 
+and $43.2 billion a quarter ago. The increases primarily reflect higher revenue partially offset by stock 
+repurchases.
+Accounts receivable was $22.1 billion with 46 days sales outstanding (DSO), down from 53 days 
+sequentially, driven by improved shipment linearity and timing of cash collections.
+Inventory was $11.3 billion with 59 days sales of inventory (DSI). Inventory increased from $10.1 
+billion, and DSI decreased from 86 days sequentially. Purchase commitments and obligations for 
+inventory and manufacturing capacity were $29.8 billion, including new capacity commitments and 
+components. Supply and capacity prepayments were $4.2 billion.
+Other non-inventory purchase obligations were $13.7 billion, including $10.6 billion of multi-year 
+cloud service agreements, down from $14.3 billion sequentially, driven by utilization of our cloud 
+service agreements. We expect cloud service agreements to be used to support our research and 
+development efforts and our DGX Cloud offerings.
+Cash flow from operating activities was $27.4 billion, up from $15.3 billion a year ago and up from 
+$16.6 billion a quarter ago. The year-on-year increase reflects higher revenue and timing of cash 
+collections. The sequential increase was driven by higher revenue, timing of cash collections, and 
+lower cash taxes. We expect a substantial increase in cash taxes in the second quarter related to 
+estimated federal and state cash tax payments.
+We utilized cash of $14.3 billion towards shareholder returns, including $14.1 billion in share 
+repurchases and $244 million in cash dividends.

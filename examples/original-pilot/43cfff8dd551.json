@@ -1,0 +1,829 @@
+{
+  "run_id": "43cfff8dd551",
+  "mode": "multi",
+  "status": "draft_needs_human_review",
+  "request": {
+    "event": "Assess the MI308 export license requirement and AMD exposure disclosed in April 2025. Distinguish expected charges from realized losses.",
+    "ticker": "AMD",
+    "assessment_time": "2025-04-18T09:00:00+08:00"
+  },
+  "claims": [
+    {
+      "text": "AMD completed its initial assessment of a new U.S. license requirement for exports of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent there, on April 15, 2025.",
+      "evidence_id": "AMD-8K-20250416",
+      "quote": "On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United States government for the export of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries",
+      "source_url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000039/0000002488-25-000039.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "d4051d593fa98977becae5ed6fdbc20942ca5d9746760e38e49c45b131988042",
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "text": "The export control applies to AMD's MI308 products.",
+      "evidence_id": "AMD-8K-20250416",
+      "quote": "The Export Control applies to the Company\u2019s MI308 products.",
+      "source_url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000039/0000002488-25-000039.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "d4051d593fa98977becae5ed6fdbc20942ca5d9746760e38e49c45b131988042",
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "text": "AMD expects to apply for licenses but states there is no assurance they will be granted.",
+      "evidence_id": "AMD-8K-20250416",
+      "quote": "The Company expects to apply for licenses but there is no assurance that licenses will be granted.",
+      "source_url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000039/0000002488-25-000039.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "snapshot_sha256": "d4051d593fa98977becae5ed6fdbc20942ca5d9746760e38e49c45b131988042",
+      "support_status": "mechanical_link_only_human_review_required"
+    }
+  ],
+  "rejected_claims": [],
+  "scenarios": [
+    "If licenses are granted for MI308 exports, some portion of the anticipated inventory and purchase-commitment reserves may be avoided or reversed, so realized losses could fall below the stated ceiling.",
+    "If licenses are denied or the restriction broadens, AMD could recognize charges at or near the upper end of the disclosed range, with possible further exposure beyond the initial assessment."
+  ],
+  "uncertainties": [
+    "No verified source in the available evidence states the up-to-$800 million anticipated charge; that figure and its cautionary forward-looking framing could not be confirmed against an exact quote, so the expectation-versus-realized charge distinction is unsupported.",
+    "No source in the available evidence quantifies how much of any charge was actually recognized as a realized loss in Q1 2025 or later periods.",
+    "The specific implementing rule (citation, effective date, scope details) for the MI308 license requirement is not identified in the evidence.",
+    "Whether AMD has filed license applications, and any government response, is absent from the evidence."
+  ],
+  "verifier": {
+    "type": "json_object",
+    "blocking_issues": [],
+    "notes": [
+      "Claim 1 verified: AMD-8K-20250416 contains the exact quote stating AMD completed its initial assessment of the new license requirement on April 15, 2025, covering China (including Hong Kong and Macau), D:5 countries, and companies headquartered or with an ultimate parent there.",
+      "Claim 2 verified: exact substring 'The Export Control applies to the Company's MI308 products.' present in AMD-8K-20250416.",
+      "Claim 3 verified: exact substring 'The Company expects to apply for licenses but there is no assurance that licenses will be granted.' present in AMD-8K-20250416.",
+      "Uncertainty 1 is INCORRECT as stated: the draft says the up-to-$800 million figure 'could not be confirmed against an exact quote,' but AMD-8K-20250416 contains 'The Company expects that the Export Control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves.' The uncertainty text should be corrected to note the $800M is confirmed but is a forward-looking expectation, not a realized loss.",
+      "Uncertainty 2 is supported: the evidence gives no figure for charges actually recognized (realized) in Q1 2025 or later; the filing only gives the up-to-$800M expectation.",
+      "Uncertainty 3 is supported: the filing refers only to 'a new license requirement implemented by the United States government' with no rule citation, effective date, or detailed scope.",
+      "Uncertainty 4 is supported: the filing states AMD 'expects to apply for licenses' with no indication any application has been filed or any government response received.",
+      "Scenario 1 and Scenario 2 are conditional and consistent with the filing's forward-looking language; both are appropriately labeled as conditional and neither asserts a realized outcome.",
+      "The February 2025 draft does not include the 'approximately $800 million' expected-charge figure as a claim despite it being directly quotable; consider adding it as a claim (labeled expected, not realized) so the expected-vs-realized distinction is explicit rather than only in the uncertainties."
+    ]
+  },
+  "error": null,
+  "metrics": {
+    "elapsed_seconds": 18.145,
+    "model_calls": 13,
+    "usage": [
+      {
+        "prompt_tokens": 287,
+        "completion_tokens": 121,
+        "total_tokens": 408,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 287
+      },
+      {
+        "prompt_tokens": 376,
+        "completion_tokens": 25,
+        "total_tokens": 401,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 376
+      },
+      {
+        "prompt_tokens": 373,
+        "completion_tokens": 23,
+        "total_tokens": 396,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 373
+      },
+      {
+        "prompt_tokens": 517,
+        "completion_tokens": 19,
+        "total_tokens": 536,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 261
+      },
+      {
+        "prompt_tokens": 522,
+        "completion_tokens": 16,
+        "total_tokens": 538,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 266
+      },
+      {
+        "prompt_tokens": 1349,
+        "completion_tokens": 30,
+        "total_tokens": 1379,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 837
+      },
+      {
+        "prompt_tokens": 1344,
+        "completion_tokens": 560,
+        "total_tokens": 1904,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 832
+      },
+      {
+        "prompt_tokens": 1509,
+        "completion_tokens": 628,
+        "total_tokens": 2137,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 229
+      },
+      {
+        "prompt_tokens": 1516,
+        "completion_tokens": 577,
+        "total_tokens": 2093,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1388
+      },
+      {
+        "prompt_tokens": 1707,
+        "completion_tokens": 295,
+        "total_tokens": 2002,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1707
+      },
+      {
+        "prompt_tokens": 1315,
+        "completion_tokens": 47,
+        "total_tokens": 1362,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1187
+      },
+      {
+        "prompt_tokens": 1391,
+        "completion_tokens": 467,
+        "total_tokens": 1858,
+        "prompt_tokens_details": {
+          "cached_tokens": 1152
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 239
+      },
+      {
+        "prompt_tokens": 1582,
+        "completion_tokens": 456,
+        "total_tokens": 2038,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1582
+      }
+    ],
+    "eligible_documents": 1,
+    "accepted_claims": 3,
+    "rejected_claims_count": 0,
+    "accuracy": "not_measured",
+    "cost": "not_priced"
+  },
+  "model_config": {
+    "model": "deepseek-flash",
+    "json_mode": true,
+    "thinking_mode": "disabled",
+    "token_field": "max_tokens",
+    "max_output_tokens": 2200,
+    "max_calls": 24,
+    "seconds": 180
+  },
+  "corpus_sha256": "508d517fb01b88b545127ae21bf550f25d695241237a098605c7b39c4860fadc",
+  "events": [
+    {
+      "elapsed_seconds": 0.0,
+      "role": "harness",
+      "action": "eligibility",
+      "detail": {
+        "eligible": [
+          "AMD-8K-20250416"
+        ],
+        "excluded_count": 3
+      }
+    },
+    {
+      "elapsed_seconds": 1.303,
+      "role": "coordinator",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 1.303,
+      "role": "coordinator",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "event_task": "Assess MI308 export license requirement and AMD's April 2025 disclosure: establish timeline of the license requirement, quantify any disclosed expected charges (e.g., inventory/write-down or impairment ranges) versus realized losses actually recognized, and cite original filings/press statements.",
+          "company_task": "Assess AMD exposure to MI308 export controls as of 2025-04-18: identify the specific disclosure language, the China/Data Center segment revenue at risk, any stated charge or range, and separate guidance-based expectations from reported realized amounts."
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 2.193,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 2.193,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "AMD MI308 export license requirement April 2025 8-K $800 million charge"
+      }
+    },
+    {
+      "elapsed_seconds": 2.193,
+      "role": "event_researcher",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "AMD MI308 export license requirement April 2025 8-K $800 million charge"
+        },
+        "result": [
+          {
+            "id": "AMD-8K-20250416",
+            "title": "AMD MI308 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2025-04-16",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events. On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United Stat"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 2.364,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 2.364,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "AMD MI308 export license China April 2025 8-K disclosure charge"
+      }
+    },
+    {
+      "elapsed_seconds": 2.364,
+      "role": "company_researcher",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "AMD MI308 export license China April 2025 8-K disclosure charge"
+        },
+        "result": [
+          {
+            "id": "AMD-8K-20250416",
+            "title": "AMD MI308 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2025-04-16",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events. On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United Stat"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 2.924,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 2.924,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "read",
+        "id": "AMD-8K-20250416"
+      }
+    },
+    {
+      "elapsed_seconds": 2.924,
+      "role": "company_researcher",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "AMD-8K-20250416"
+        },
+        "result": {
+          "id": "AMD-8K-20250416",
+          "ticker": "AMD",
+          "title": "AMD MI308 export license disclosure",
+          "published_date": "2025-04-16",
+          "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000039/0000002488-25-000039.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events. On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United States government for the export of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries (the \u201cExport Control\u201d). The Export Control applies to the Company\u2019s MI308 products. The Company expects to apply for licenses but there is no assurance that licenses will be granted. The Company expects that the Export Control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves. Cautionary Note Regarding Forward Looking Statements This Current Report on Form 8-K contains forward-looking statements, including statements regarding the financial impact of export controls, which are made pursuant to the Safe Harbor provisions of the Private Securities Litigation Reform Act of 1995. Forward-looking statements are commonly identified by words such as \u201cwill be,\u201d \u201cmay,\u201d \u201cexpects,\u201d \u201cbelieves,\u201d \u201cplans\u201d and \u201cintends\u201d and other terms with similar meaning. You are cautioned that the forward-looking statements in this Current Report on Form 8-K are based on current beliefs, assumptions and expectations, speak only as of the date of this Current Report on Form 8- K and involve risks and uncertainties that could cause actual results to differ materially from current expectations. Such statements are subject to certain known and unknown risks and uncertainties, many of which are difficult to predict and generally beyond the Company\u2019s control, that could cause actual results and other future events to differ materially from those expressed in, or implied or projected by, the forward-looking information and statements. Material factors that could cause actual results to differ materially from current expectations include, without limitation: market conditions; global economic conditions, the Company's reliance on third parties to manufacture, assemble, package and test its products; the impact of technological development and competition; development of new products and technologies or enhancements to the Company's existing product and technologies; market acceptance of the Company's products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; and the risk factors detailed in the Company\u2019s Annual Report on Form 10-K for the year ended December 28, 2024 and those risk factors set forth from time to time in the Company\u2019s other filings with the SEC. For the reasons discussed above, you should not place undue reliance on the forward-looking statements in this Current Report on Form 8-K. The Company undertakes no obligation to update the forward-looking statements set forth in this Current Report on Form 8-K, whether as a result of new information, future events or otherwise, unless required by applicable securities laws.",
+          "snapshot": "data/sources/amd_2025_8k.pdf",
+          "snapshot_sha256": "d4051d593fa98977becae5ed6fdbc20942ca5d9746760e38e49c45b131988042"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 3.103,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 3.103,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "read",
+        "id": "AMD-8K-20250416"
+      }
+    },
+    {
+      "elapsed_seconds": 3.103,
+      "role": "event_researcher",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "AMD-8K-20250416"
+        },
+        "result": {
+          "id": "AMD-8K-20250416",
+          "ticker": "AMD",
+          "title": "AMD MI308 export license disclosure",
+          "published_date": "2025-04-16",
+          "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000039/0000002488-25-000039.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events. On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United States government for the export of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries (the \u201cExport Control\u201d). The Export Control applies to the Company\u2019s MI308 products. The Company expects to apply for licenses but there is no assurance that licenses will be granted. The Company expects that the Export Control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves. Cautionary Note Regarding Forward Looking Statements This Current Report on Form 8-K contains forward-looking statements, including statements regarding the financial impact of export controls, which are made pursuant to the Safe Harbor provisions of the Private Securities Litigation Reform Act of 1995. Forward-looking statements are commonly identified by words such as \u201cwill be,\u201d \u201cmay,\u201d \u201cexpects,\u201d \u201cbelieves,\u201d \u201cplans\u201d and \u201cintends\u201d and other terms with similar meaning. You are cautioned that the forward-looking statements in this Current Report on Form 8-K are based on current beliefs, assumptions and expectations, speak only as of the date of this Current Report on Form 8- K and involve risks and uncertainties that could cause actual results to differ materially from current expectations. Such statements are subject to certain known and unknown risks and uncertainties, many of which are difficult to predict and generally beyond the Company\u2019s control, that could cause actual results and other future events to differ materially from those expressed in, or implied or projected by, the forward-looking information and statements. Material factors that could cause actual results to differ materially from current expectations include, without limitation: market conditions; global economic conditions, the Company's reliance on third parties to manufacture, assemble, package and test its products; the impact of technological development and competition; development of new products and technologies or enhancements to the Company's existing product and technologies; market acceptance of the Company's products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; and the risk factors detailed in the Company\u2019s Annual Report on Form 10-K for the year ended December 28, 2024 and those risk factors set forth from time to time in the Company\u2019s other filings with the SEC. For the reasons discussed above, you should not place undue reliance on the forward-looking statements in this Current Report on Form 8-K. The Company undertakes no obligation to update the forward-looking statements set forth in this Current Report on Form 8-K, whether as a result of new information, future events or otherwise, unless required by applicable securities laws.",
+          "snapshot": "data/sources/amd_2025_8k.pdf",
+          "snapshot_sha256": "d4051d593fa98977becae5ed6fdbc20942ca5d9746760e38e49c45b131988042"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 3.785,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 3.785,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "AMD Q1 2025 10-Q MI308 export control charge recognized inventory write-down realized"
+      }
+    },
+    {
+      "elapsed_seconds": 3.786,
+      "role": "event_researcher",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "AMD Q1 2025 10-Q MI308 export control charge recognized inventory write-down realized"
+        },
+        "result": [
+          {
+            "id": "AMD-8K-20250416",
+            "title": "AMD MI308 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2025-04-16",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events. On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United Stat"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 5.775,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 5.775,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [
+            {
+              "text": "On April 15, 2025, AMD completed its initial assessment of a new U.S. government license requirement for exports of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United States government for the export of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries"
+            },
+            {
+              "text": "The export control applies to AMD's MI308 products.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "The Export Control applies to the Company\u2019s MI308 products."
+            },
+            {
+              "text": "AMD expects to apply for licenses but states there is no assurance that licenses will be granted.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "The Company expects to apply for licenses but there is no assurance that licenses will be granted."
+            },
+            {
+              "text": "AMD expects the export control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "The Company expects that the Export Control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves."
+            }
+          ],
+          "scenarios": [
+            "If licenses are denied and the charge materializes near the disclosed ceiling, AMD could record up to roughly $800 million in inventory, purchase commitment and related reserve charges related to MI308 products destined for affected markets.",
+            "If licenses are granted for some shipments, the realized charge could be lower than the disclosed up-to-$800 million estimate, since the figure is framed as a potential maximum rather than a confirmed amount."
+          ],
+          "uncertainties": [
+            "The 8-K does not quantify China or Data Center segment revenue specifically at risk from the MI308 export control, so segment-level revenue exposure is undetermined from this source.",
+            "The $800 million is a forward-looking expectation of a potential charge, not a realized amount; no actual reported loss is stated in this filing.",
+            "The specific date of recognition of any charge (e.g., which fiscal quarter) is not specified in the disclosed text.",
+            "The likelihood or timeline for license applications and decisions is not disclosed, leaving realized outcomes uncertain."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 7.526,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 7.526,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [
+            {
+              "text": "On April 15, 2025, AMD completed its initial assessment of a new U.S. government license requirement for exports of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United States government for the export of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries"
+            },
+            {
+              "text": "AMD disclosed that the new export control applies to its MI308 products.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "The Export Control applies to the Company\u2019s MI308 products."
+            },
+            {
+              "text": "AMD stated it expects to apply for licenses but that there is no assurance licenses will be granted.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "The Company expects to apply for licenses but there is no assurance that licenses will be granted."
+            },
+            {
+              "text": "AMD disclosed that the export control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves; this was framed as an expectation, not a realized charge.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "The Company expects that the Export Control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves."
+            },
+            {
+              "text": "The $800 million figure was disclosed within a forward-looking-statement cautionary note, with AMD noting actual results could differ materially from current expectations.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "involve risks and uncertainties that could cause actual results to differ materially from current expectations"
+            }
+          ],
+          "scenarios": [
+            "If licenses are granted for MI308 exports, some portion of the anticipated inventory and purchase-commitment reserves may be avoided or reversed, so realized losses could be below the stated ceiling.",
+            "If licenses are denied or the restriction broadens, AMD could recognize charges at or near the upper end of the disclosed range, with possible further exposure beyond the initial assessment."
+          ],
+          "uncertainties": [
+            "No original filing in the available evidence quantifies the amount of the $800 million expectation that was actually recognized as a realized charge in Q1 2025 or later periods.",
+            "The precise legal/regulatory instrument (rule citation, effective date and scope details) implementing the MI308 license requirement is not identified in the available evidence.",
+            "Whether AMD has filed license applications and any government response are absent from the evidence.",
+            "The disclosure does not break out inventory versus purchase-commitment versus other reserves within the up-to-$800 million estimate."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 10.045,
+      "role": "impact_analyst",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 10.046,
+      "role": "impact_analyst",
+      "action": "model_output",
+      "detail": {
+        "type": "json_object",
+        "result": {
+          "claims": [
+            {
+              "text": "AMD completed its initial assessment of a new U.S. license requirement for exports of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent there, on April 15, 2025.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United States government for the export of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries"
+            },
+            {
+              "text": "The export control applies to AMD's MI308 products.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "The Export Control applies to the Company\u2019s MI308 products."
+            },
+            {
+              "text": "AMD expects to apply for licenses but states there is no assurance they will be granted.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "The Company expects to apply for licenses but there is no assurance that licenses will be granted."
+            },
+            {
+              "text": "The up-to-approximately-$800 million charge for inventory, purchase commitments and related reserves is stated as an expectation, not a realized loss.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "The Company expects that the Export Control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves."
+            },
+            {
+              "text": "The $800 million figure sits within a forward-looking cautionary note warning actual results could differ materially.",
+              "evidence_id": "AMD-8K-20250416",
+              "quote": "involve risks and uncertainties that could cause actual results to differ materially from current expectations"
+            }
+          ],
+          "scenarios": [
+            "If licenses are granted for MI308 exports, some portion of the anticipated inventory and purchase-commitment reserves may be avoided or reversed, so realized losses could fall below the stated ceiling.",
+            "If licenses are denied or the restriction broadens, AMD could recognize charges at or near the upper end of the disclosed range, with possible further exposure beyond the initial assessment."
+          ],
+          "uncertainties": [
+            "No source in the available evidence quantifies how much of the up-to-$800 million expectation was actually recognized as a realized charge in Q1 2025 or later periods.",
+            "The specific implementing rule (citation, effective date, scope details) for the MI308 license requirement is not identified in the evidence.",
+            "Whether AMD has filed license applications, and any government response, is absent from the evidence.",
+            "The disclosure does not break out inventory versus purchase-commitment versus other reserves within the up-to-$800 million estimate."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 10.046,
+      "role": "impact_analyst",
+      "action": "normalized_finish_envelope",
+      "detail": {
+        "fields": [
+          "claims",
+          "scenarios",
+          "uncertainties"
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 10.046,
+      "role": "verifier",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "AMD-8K-20250416"
+        },
+        "result": {
+          "id": "AMD-8K-20250416",
+          "ticker": "AMD",
+          "title": "AMD MI308 export license disclosure",
+          "published_date": "2025-04-16",
+          "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000039/0000002488-25-000039.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events. On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United States government for the export of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries (the \u201cExport Control\u201d). The Export Control applies to the Company\u2019s MI308 products. The Company expects to apply for licenses but there is no assurance that licenses will be granted. The Company expects that the Export Control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves. Cautionary Note Regarding Forward Looking Statements This Current Report on Form 8-K contains forward-looking statements, including statements regarding the financial impact of export controls, which are made pursuant to the Safe Harbor provisions of the Private Securities Litigation Reform Act of 1995. Forward-looking statements are commonly identified by words such as \u201cwill be,\u201d \u201cmay,\u201d \u201cexpects,\u201d \u201cbelieves,\u201d \u201cplans\u201d and \u201cintends\u201d and other terms with similar meaning. You are cautioned that the forward-looking statements in this Current Report on Form 8-K are based on current beliefs, assumptions and expectations, speak only as of the date of this Current Report on Form 8- K and involve risks and uncertainties that could cause actual results to differ materially from current expectations. Such statements are subject to certain known and unknown risks and uncertainties, many of which are difficult to predict and generally beyond the Company\u2019s control, that could cause actual results and other future events to differ materially from those expressed in, or implied or projected by, the forward-looking information and statements. Material factors that could cause actual results to differ materially from current expectations include, without limitation: market conditions; global economic conditions, the Company's reliance on third parties to manufacture, assemble, package and test its products; the impact of technological development and competition; development of new products and technologies or enhancements to the Company's existing product and technologies; market acceptance of the Company's products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; and the risk factors detailed in the Company\u2019s Annual Report on Form 10-K for the year ended December 28, 2024 and those risk factors set forth from time to time in the Company\u2019s other filings with the SEC. For the reasons discussed above, you should not place undue reliance on the forward-looking statements in this Current Report on Form 8-K. The Company undertakes no obligation to update the forward-looking statements set forth in this Current Report on Form 8-K, whether as a result of new information, future events or otherwise, unless required by applicable securities laws.",
+          "snapshot": "data/sources/amd_2025_8k.pdf",
+          "snapshot_sha256": "d4051d593fa98977becae5ed6fdbc20942ca5d9746760e38e49c45b131988042"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 12.143,
+      "role": "verifier",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 12.143,
+      "role": "verifier",
+      "action": "model_output",
+      "detail": {
+        "type": "json_object",
+        "blocking_issues": [],
+        "notes": [
+          "All five claims match exact substrings in evidence AMD-8K-20250416. Verified: April 15, 2025 initial-assessment date and China/HK/Macau/D:5 scope; MI308 applicability; expected license applications with no assurance of grant; the 'up to approximately $800 million' expectation language; and the forward-looking cautionary note.",
+          "Claim 4's distinction (expectation vs. realized loss) is inferential, not verbatim. The filing uses 'expects' and 'may result in' but nowhere labels the charge as unrealized or states it was not recognized; the draft's 'not a realized loss' is a fair interpretation of the language but should be understood as interpretive.",
+          "Scenarios are properly conditional and do not assert facts. The 'avoided or reversed' scenario (license grant reducing reserves) is a reasonable contingency but not explicitly stated in the filing; it should remain framed as hypothetical.",
+          "Uncertainties are accurate gaps: the filing gives no Q1 2025 realized charge figure, no rule citation/effective date, no confirmation of filings or government response, and no breakdown by inventory/purchase commitments/other reserves.",
+          "No stock price forecasts present. Assessment time 2025-04-18 post-dates the 2025-04-16 filing, consistent with using this disclosure."
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 12.143,
+      "role": "verifier",
+      "action": "normalized_finish_envelope",
+      "detail": {
+        "fields": [
+          "type",
+          "blocking_issues",
+          "notes"
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 13.003,
+      "role": "impact_analyst",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 13.003,
+      "role": "impact_analyst",
+      "action": "invalid_model_json",
+      "detail": {
+        "error": "Extra data: line 3 column 1 (char 141)",
+        "final_content": "{\"action\":\"search\",\"query\":\"AMD MI308 export license requirement April 2025 8-K charges up to $800 million inventory purchase commitments\"}\n\n{\"action\":\"read\",\"id\":\"AMD-8K-20250416\"}"
+      }
+    },
+    {
+      "elapsed_seconds": 15.122,
+      "role": "impact_analyst",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 15.122,
+      "role": "impact_analyst",
+      "action": "model_output",
+      "detail": {
+        "claims": [
+          {
+            "text": "AMD completed its initial assessment of a new U.S. license requirement for exports of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent there, on April 15, 2025.",
+            "evidence_id": "AMD-8K-20250416",
+            "quote": "On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United States government for the export of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries"
+          },
+          {
+            "text": "The export control applies to AMD's MI308 products.",
+            "evidence_id": "AMD-8K-20250416",
+            "quote": "The Export Control applies to the Company\u2019s MI308 products."
+          },
+          {
+            "text": "AMD expects to apply for licenses but states there is no assurance they will be granted.",
+            "evidence_id": "AMD-8K-20250416",
+            "quote": "The Company expects to apply for licenses but there is no assurance that licenses will be granted."
+          }
+        ],
+        "scenarios": [
+          "If licenses are granted for MI308 exports, some portion of the anticipated inventory and purchase-commitment reserves may be avoided or reversed, so realized losses could fall below the stated ceiling.",
+          "If licenses are denied or the restriction broadens, AMD could recognize charges at or near the upper end of the disclosed range, with possible further exposure beyond the initial assessment."
+        ],
+        "uncertainties": [
+          "No verified source in the available evidence states the up-to-$800 million anticipated charge; that figure and its cautionary forward-looking framing could not be confirmed against an exact quote, so the expectation-versus-realized charge distinction is unsupported.",
+          "No source in the available evidence quantifies how much of any charge was actually recognized as a realized loss in Q1 2025 or later periods.",
+          "The specific implementing rule (citation, effective date, scope details) for the MI308 license requirement is not identified in the evidence.",
+          "Whether AMD has filed license applications, and any government response, is absent from the evidence."
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 15.122,
+      "role": "impact_analyst",
+      "action": "normalized_finish_envelope",
+      "detail": {
+        "fields": [
+          "claims",
+          "scenarios",
+          "uncertainties"
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 15.123,
+      "role": "verifier",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "AMD-8K-20250416"
+        },
+        "result": {
+          "id": "AMD-8K-20250416",
+          "ticker": "AMD",
+          "title": "AMD MI308 export license disclosure",
+          "published_date": "2025-04-16",
+          "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000039/0000002488-25-000039.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events. On April 15, 2025, Advanced Micro Devices, Inc. (the \u201cCompany\u201d) completed its initial assessment of a new license requirement implemented by the United States government for the export of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent in such countries (the \u201cExport Control\u201d). The Export Control applies to the Company\u2019s MI308 products. The Company expects to apply for licenses but there is no assurance that licenses will be granted. The Company expects that the Export Control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves. Cautionary Note Regarding Forward Looking Statements This Current Report on Form 8-K contains forward-looking statements, including statements regarding the financial impact of export controls, which are made pursuant to the Safe Harbor provisions of the Private Securities Litigation Reform Act of 1995. Forward-looking statements are commonly identified by words such as \u201cwill be,\u201d \u201cmay,\u201d \u201cexpects,\u201d \u201cbelieves,\u201d \u201cplans\u201d and \u201cintends\u201d and other terms with similar meaning. You are cautioned that the forward-looking statements in this Current Report on Form 8-K are based on current beliefs, assumptions and expectations, speak only as of the date of this Current Report on Form 8- K and involve risks and uncertainties that could cause actual results to differ materially from current expectations. Such statements are subject to certain known and unknown risks and uncertainties, many of which are difficult to predict and generally beyond the Company\u2019s control, that could cause actual results and other future events to differ materially from those expressed in, or implied or projected by, the forward-looking information and statements. Material factors that could cause actual results to differ materially from current expectations include, without limitation: market conditions; global economic conditions, the Company's reliance on third parties to manufacture, assemble, package and test its products; the impact of technological development and competition; development of new products and technologies or enhancements to the Company's existing product and technologies; market acceptance of the Company's products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; and the risk factors detailed in the Company\u2019s Annual Report on Form 10-K for the year ended December 28, 2024 and those risk factors set forth from time to time in the Company\u2019s other filings with the SEC. For the reasons discussed above, you should not place undue reliance on the forward-looking statements in this Current Report on Form 8-K. The Company undertakes no obligation to update the forward-looking statements set forth in this Current Report on Form 8-K, whether as a result of new information, future events or otherwise, unless required by applicable securities laws.",
+          "snapshot": "data/sources/amd_2025_8k.pdf",
+          "snapshot_sha256": "d4051d593fa98977becae5ed6fdbc20942ca5d9746760e38e49c45b131988042"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 18.144,
+      "role": "verifier",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 18.145,
+      "role": "verifier",
+      "action": "model_output",
+      "detail": {
+        "type": "json_object",
+        "blocking_issues": [],
+        "notes": [
+          "Claim 1 verified: AMD-8K-20250416 contains the exact quote stating AMD completed its initial assessment of the new license requirement on April 15, 2025, covering China (including Hong Kong and Macau), D:5 countries, and companies headquartered or with an ultimate parent there.",
+          "Claim 2 verified: exact substring 'The Export Control applies to the Company's MI308 products.' present in AMD-8K-20250416.",
+          "Claim 3 verified: exact substring 'The Company expects to apply for licenses but there is no assurance that licenses will be granted.' present in AMD-8K-20250416.",
+          "Uncertainty 1 is INCORRECT as stated: the draft says the up-to-$800 million figure 'could not be confirmed against an exact quote,' but AMD-8K-20250416 contains 'The Company expects that the Export Control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves.' The uncertainty text should be corrected to note the $800M is confirmed but is a forward-looking expectation, not a realized loss.",
+          "Uncertainty 2 is supported: the evidence gives no figure for charges actually recognized (realized) in Q1 2025 or later; the filing only gives the up-to-$800M expectation.",
+          "Uncertainty 3 is supported: the filing refers only to 'a new license requirement implemented by the United States government' with no rule citation, effective date, or detailed scope.",
+          "Uncertainty 4 is supported: the filing states AMD 'expects to apply for licenses' with no indication any application has been filed or any government response received.",
+          "Scenario 1 and Scenario 2 are conditional and consistent with the filing's forward-looking language; both are appropriately labeled as conditional and neither asserts a realized outcome.",
+          "The February 2025 draft does not include the 'approximately $800 million' expected-charge figure as a claim despite it being directly quotable; consider adding it as a claim (labeled expected, not realized) so the expected-vs-realized distinction is explicit rather than only in the uncertainties."
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 18.145,
+      "role": "verifier",
+      "action": "normalized_finish_envelope",
+      "detail": {
+        "fields": [
+          "type",
+          "blocking_issues",
+          "notes"
+        ]
+      }
+    }
+  ]
+}

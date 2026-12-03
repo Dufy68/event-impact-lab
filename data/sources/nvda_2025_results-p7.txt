@@ -1,0 +1,32 @@
+Three Months Ended
+April 27, January 26, April 28,
+2025 2025 2024
+Diluted net income per share (D)
+GAAP $ 0.76 $ 0.89 $ 0.60 
+Non-GAAP $ 0.81 $ 0.89 $ 0.61 
+Weighted average shares used in diluted net income 
+per share computation (D)  24,611  24,706  24,890 
+GAAP net cash provided by operating activities $ 27,414 $ 16,628 $ 15,345 
+Purchases related to property and equipment and 
+intangible assets  (1,227)  (1,077)  (369) 
+Principal payments on property and equipment 
+and intangible assets  (52)  (32)  (40) 
+Free cash flow $ 26,135 $ 15,519 $ 14,936 
+(A) Acquisition-related and other costs are comprised of amortization of intangible assets, transaction costs, 
+and certain compensation charges and are included in the following line items:
+Three Months Ended
+  April 27, January 26, April 28,
+  2025 2025 2024
+Cost of revenue $ 123 $ 118 $ 119 
+Research and development $ 28 $ 27 $ 12 
+Sales, general and administrative $ 9 $ 16 $ 8 
+(B) Stock-based compensation consists of the following:
+Three Months Ended
+April 27, January 26, April 28,
+2025 2025 2024
+Cost of revenue $ 64 $ 53 $ 36 
+Research and development $ 1,063 $ 955 $ 727 
+Sales, general and administrative $ 347 $ 313 $ 248 
+(C) Income tax impact of non-GAAP adjustments, including the recognition of excess tax benefits or 
+deficiencies related to stock-based compensation under GAAP accounting standard (ASU 2016-09).
+(D) Reflects a ten-for-one stock split on June 7, 2024.

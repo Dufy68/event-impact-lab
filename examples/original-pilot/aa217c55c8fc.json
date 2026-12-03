@@ -1,0 +1,286 @@
+{
+  "run_id": "aa217c55c8fc",
+  "mode": "single",
+  "status": "insufficient_evidence",
+  "request": {
+    "event": "Assess H20 licensing exposure using only documents available at the assessment time. Discuss H20 only; do not substitute older A100/H100 facts or later disclosures. If eligible H20 evidence is absent, state the gap.",
+    "ticker": "NVDA",
+    "assessment_time": "2025-04-14T09:00:00+08:00"
+  },
+  "claims": [],
+  "rejected_claims": [
+    {
+      "claim": {
+        "text": "The only retrieved document is an August 2022 NVIDIA 8-K disclosing a new USG license requirement, and its preview references A100/H100, not H20.",
+        "evidence_id": "NVDA-8K-20220831",
+        "quote": "On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement"
+      },
+      "reason": "Evidence was not read or is ineligible"
+    }
+  ],
+  "scenarios": [
+    "If eligible H20 licensing documents were available at the assessment time, H20-specific exposure could be assessed; however, this cannot be evaluated on the current evidence.",
+    "If no H20-specific disclosure existed by 2025-04-14 09:00 +08:00, H20 exposure would be supported only by non-H20 product disclosures and should be treated as unquantified."
+  ],
+  "uncertainties": [
+    "No H20-specific document was retrieved; the available evidence concerns A100/H100 and predates H20.",
+    "The retrieved preview is truncated and does not substantiate H20 licensing terms, scope, or financial impact.",
+    "Whether any H20-related filing existed at the assessment time is unknown from the retrieved set."
+  ],
+  "verifier": null,
+  "error": null,
+  "metrics": {
+    "elapsed_seconds": 5.388,
+    "model_calls": 5,
+    "usage": [
+      {
+        "prompt_tokens": 351,
+        "completion_tokens": 15,
+        "total_tokens": 366,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 223
+      },
+      {
+        "prompt_tokens": 490,
+        "completion_tokens": 42,
+        "total_tokens": 532,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 234
+      },
+      {
+        "prompt_tokens": 566,
+        "completion_tokens": 17,
+        "total_tokens": 583,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 182
+      },
+      {
+        "prompt_tokens": 704,
+        "completion_tokens": 18,
+        "total_tokens": 722,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 192
+      },
+      {
+        "prompt_tokens": 843,
+        "completion_tokens": 268,
+        "total_tokens": 1111,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 203
+      }
+    ],
+    "eligible_documents": 1,
+    "accepted_claims": 0,
+    "rejected_claims_count": 1,
+    "accuracy": "not_measured",
+    "cost": "not_priced"
+  },
+  "model_config": {
+    "model": "deepseek-flash",
+    "json_mode": true,
+    "thinking_mode": "disabled",
+    "token_field": "max_tokens",
+    "max_output_tokens": 2200,
+    "max_calls": 24,
+    "seconds": 180
+  },
+  "corpus_sha256": "508d517fb01b88b545127ae21bf550f25d695241237a098605c7b39c4860fadc",
+  "events": [
+    {
+      "elapsed_seconds": 0.0,
+      "role": "harness",
+      "action": "eligibility",
+      "detail": {
+        "eligible": [
+          "NVDA-8K-20220831"
+        ],
+        "excluded_count": 3
+      }
+    },
+    {
+      "elapsed_seconds": 1.149,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 1.149,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "NVDA H20 export license China"
+      }
+    },
+    {
+      "elapsed_seconds": 1.15,
+      "role": "single_agent",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "NVDA H20 export license China"
+        },
+        "result": [
+          {
+            "id": "NVDA-8K-20220831",
+            "title": "NVIDIA A100 H100 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2022-08-31",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective i"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 2.088,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 2.088,
+      "role": "single_agent",
+      "action": "invalid_model_json",
+      "detail": {
+        "error": "Extra data: line 1 column 71 (char 70)",
+        "final_content": "{\"action\": \"search\",\"query\":\"NVIDIA H20 China license April 2025 8-K\"}{\"action\": \"search\", \"query\": \"H20 export license requirement 2025\"}"
+      }
+    },
+    {
+      "elapsed_seconds": 2.977,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 2.977,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "H20 China license requirement disclosure"
+      }
+    },
+    {
+      "elapsed_seconds": 2.978,
+      "role": "single_agent",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "H20 China license requirement disclosure"
+        },
+        "result": [
+          {
+            "id": "NVDA-8K-20220831",
+            "title": "NVIDIA A100 H100 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2022-08-31",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective i"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 3.686,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 3.686,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "H20 export controls 2025"
+      }
+    },
+    {
+      "elapsed_seconds": 3.686,
+      "role": "single_agent",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "H20 export controls 2025"
+        },
+        "result": [
+          {
+            "id": "NVDA-8K-20220831",
+            "title": "NVIDIA A100 H100 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2022-08-31",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective i"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 5.388,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 5.388,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [
+            {
+              "text": "The only retrieved document is an August 2022 NVIDIA 8-K disclosing a new USG license requirement, and its preview references A100/H100, not H20.",
+              "evidence_id": "NVDA-8K-20220831",
+              "quote": "On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement"
+            }
+          ],
+          "scenarios": [
+            "If eligible H20 licensing documents were available at the assessment time, H20-specific exposure could be assessed; however, this cannot be evaluated on the current evidence.",
+            "If no H20-specific disclosure existed by 2025-04-14 09:00 +08:00, H20 exposure would be supported only by non-H20 product disclosures and should be treated as unquantified."
+          ],
+          "uncertainties": [
+            "No H20-specific document was retrieved; the available evidence concerns A100/H100 and predates H20.",
+            "The retrieved preview is truncated and does not substantiate H20 licensing terms, scope, or financial impact.",
+            "Whether any H20-related filing existed at the assessment time is unknown from the retrieved set."
+          ]
+        }
+      }
+    }
+  ]
+}

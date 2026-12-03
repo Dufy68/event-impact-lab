@@ -1,0 +1,2062 @@
+{
+  "schema_version": "3.0",
+  "run_id": "ffb23209c991",
+  "mode": "multi",
+  "status": "partial_needs_review",
+  "request": {
+    "event": "Compare NVIDIA\u2019s April H20 charge estimate with the result disclosed in May 2025. Explain the difference and distinguish dates and measures; do not infer a stock-price effect.",
+    "ticker": "NVDA",
+    "assessment_time": "2025-05-30T09:00:00+08:00"
+  },
+  "claims": [
+    {
+      "claim_id": "C1",
+      "text": "On April 15, 2025, NVIDIA disclosed that its first quarter of fiscal year 2026 results were expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+      "evidence_refs": [
+        {
+          "evidence_id": "NVDA-8K-20250415",
+          "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+          "source_title": "NVIDIA H20 export license disclosure",
+          "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+          "source_kind": "primary_pdf_page",
+          "source_section": "PDF page 2",
+          "snapshot_sha256": "b25fb3a80890ec240935b7b70e68764d9bf3af0b1f9456b1b01f18e1072faea3",
+          "access_route": "handoff_from:event_researcher"
+        }
+      ],
+      "financial_facts": [
+        {
+          "measure": "H20-related charges (inventory, purchase commitments, and related reserves)",
+          "value": "5.5",
+          "currency": "USD",
+          "unit": "billion",
+          "period": "fiscal Q1 2026",
+          "basis": "estimated"
+        }
+      ],
+      "claim_id_origin": "model",
+      "evidence_id": "NVDA-8K-20250415",
+      "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "detected_financial_amounts": [
+        {
+          "amount": "5500000000.0",
+          "currency": "USD",
+          "unit": "billion",
+          "surface": "$5.5 billion"
+        }
+      ],
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "claim_id": "C2",
+      "text": "NVIDIA stated that the April 2025 charge estimate concerned its first quarter of fiscal year 2026, which ended on April 27, 2025.",
+      "evidence_refs": [
+        {
+          "evidence_id": "NVDA-8K-20250415",
+          "quote": "The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025.",
+          "source_title": "NVIDIA H20 export license disclosure",
+          "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+          "source_kind": "primary_pdf_page",
+          "source_section": "PDF page 2",
+          "snapshot_sha256": "b25fb3a80890ec240935b7b70e68764d9bf3af0b1f9456b1b01f18e1072faea3",
+          "access_route": "handoff_from:event_researcher"
+        }
+      ],
+      "financial_facts": [],
+      "claim_id_origin": "model",
+      "evidence_id": "NVDA-8K-20250415",
+      "quote": "The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025.",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "detected_financial_amounts": [],
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "claim_id": "C3",
+      "text": "In its May 28, 2025 results commentary, NVIDIA reported that it incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations.",
+      "evidence_refs": [
+        {
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished.",
+          "source_title": "NVIDIA H20 realized charge and revenue update",
+          "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+          "source_kind": "primary_pdf_page",
+          "source_section": "PDF page 2",
+          "snapshot_sha256": "7adc4370281c7185649f3f2d9ef7eb37c34de6de4a8e481bfb45d160410f6d8e",
+          "access_route": "handoff_from:event_researcher"
+        }
+      ],
+      "financial_facts": [
+        {
+          "measure": "H20 excess inventory and purchase obligations charge",
+          "value": "4.5",
+          "currency": "USD",
+          "unit": "billion",
+          "period": "fiscal Q1 2026",
+          "basis": "actual"
+        }
+      ],
+      "claim_id_origin": "model",
+      "evidence_id": "NVDA-CFO-20250528",
+      "quote": "As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished.",
+      "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "detected_financial_amounts": [
+        {
+          "amount": "4500000000.0",
+          "currency": "USD",
+          "unit": "billion",
+          "surface": "$4.5 billion"
+        }
+      ],
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "claim_id": "C4",
+      "text": "NVIDIA explained that the $4.5 billion charge was less than initially anticipated because it was able to re-use certain materials.",
+      "evidence_refs": [
+        {
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials.",
+          "source_title": "NVIDIA H20 realized charge and revenue update",
+          "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+          "source_kind": "primary_pdf_page",
+          "source_section": "PDF page 2",
+          "snapshot_sha256": "7adc4370281c7185649f3f2d9ef7eb37c34de6de4a8e481bfb45d160410f6d8e",
+          "access_route": "handoff_from:event_researcher"
+        }
+      ],
+      "financial_facts": [],
+      "claim_id_origin": "model",
+      "evidence_id": "NVDA-CFO-20250528",
+      "quote": "The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials.",
+      "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "detected_financial_amounts": [
+        {
+          "amount": "4500000000.0",
+          "currency": "USD",
+          "unit": "billion",
+          "surface": "$4.5 billion"
+        }
+      ],
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "claim_id": "C5",
+      "text": "Sales of NVIDIA's H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements.",
+      "evidence_refs": [
+        {
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "Sales of our H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements.",
+          "source_title": "NVIDIA H20 realized charge and revenue update",
+          "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+          "source_kind": "primary_pdf_page",
+          "source_section": "PDF page 2",
+          "snapshot_sha256": "7adc4370281c7185649f3f2d9ef7eb37c34de6de4a8e481bfb45d160410f6d8e",
+          "access_route": "handoff_from:company_researcher"
+        }
+      ],
+      "financial_facts": [
+        {
+          "measure": "H20 product sales (pre-licensing requirement)",
+          "value": "4.6",
+          "currency": "USD",
+          "unit": "billion",
+          "period": "fiscal Q1 2026",
+          "basis": "actual"
+        }
+      ],
+      "claim_id_origin": "model",
+      "evidence_id": "NVDA-CFO-20250528",
+      "quote": "Sales of our H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements.",
+      "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "detected_financial_amounts": [
+        {
+          "amount": "4600000000.0",
+          "currency": "USD",
+          "unit": "billion",
+          "surface": "$4.6 billion"
+        }
+      ],
+      "support_status": "mechanical_link_only_human_review_required"
+    },
+    {
+      "claim_id": "C6",
+      "text": "NVIDIA was unable to ship an additional $2.5 billion of H20 revenue in the first quarter of fiscal 2026.",
+      "evidence_refs": [
+        {
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "We were unable to ship an additional $2.5 billion of H20 revenue in the first quarter.",
+          "source_title": "NVIDIA H20 realized charge and revenue update",
+          "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+          "source_kind": "primary_pdf_page",
+          "source_section": "PDF page 2",
+          "snapshot_sha256": "7adc4370281c7185649f3f2d9ef7eb37c34de6de4a8e481bfb45d160410f6d8e",
+          "access_route": "handoff_from:company_researcher"
+        }
+      ],
+      "financial_facts": [
+        {
+          "measure": "H20 revenue unable to be shipped",
+          "value": "2.5",
+          "currency": "USD",
+          "unit": "billion",
+          "period": "fiscal Q1 2026",
+          "basis": "actual"
+        }
+      ],
+      "claim_id_origin": "model",
+      "evidence_id": "NVDA-CFO-20250528",
+      "quote": "We were unable to ship an additional $2.5 billion of H20 revenue in the first quarter.",
+      "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+      "source_kind": "primary_pdf_page",
+      "source_section": "PDF page 2",
+      "detected_financial_amounts": [
+        {
+          "amount": "2500000000.0",
+          "currency": "USD",
+          "unit": "billion",
+          "surface": "$2.5 billion"
+        }
+      ],
+      "support_status": "mechanical_link_only_human_review_required"
+    }
+  ],
+  "rejected_claims": [],
+  "impact_assessment": {
+    "event_summary": "On April 15, 2025, NVIDIA disclosed that its first quarter of fiscal year 2026 results were expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves. NVIDIA stated that the April 2025 charge estimate concerned its first quarter of fiscal year 2026, which ended on April 27, 2025. In its May 28, 2025 results commentary, NVIDIA reported that it incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations. NVIDIA explained that the $4.5 billion charge was less than initially anticipated because it was able to re-use certain materials.",
+    "company_exposure": "On April 15, 2025, NVIDIA disclosed that its first quarter of fiscal year 2026 results were expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves. In its May 28, 2025 results commentary, NVIDIA reported that it incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations. Sales of NVIDIA's H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements. NVIDIA was unable to ship an additional $2.5 billion of H20 revenue in the first quarter of fiscal 2026.",
+    "transmission_channels": [
+      "Conditional interpretation, not a reported fact: a realized charge below the preliminary 'up to approximately' estimate would, all else equal, weigh less on reported gross margin than the disclosed upper bound implied."
+    ],
+    "confidence": {
+      "level": "medium",
+      "rationale": "Charge figures and dates are supported by primary company disclosures read directly; however only single pages were reviewed and the estimate-to-actual reconciliation is qualitative"
+    },
+    "falsification_conditions": [
+      "A filing or commentary quantifying the components of the difference between the preliminary $5.5 billion estimate and the $4.5 billion actual in a way inconsistent with material re-use",
+      "Disclosure that the April figure was a point estimate rather than an upper bound, altering the comparison"
+    ]
+  },
+  "scenarios": [
+    {
+      "kind": "conditional",
+      "label": "Composition of the difference between the preliminary and realized charge",
+      "assumptions": [
+        "The difference between the 'up to approximately $5.5 billion' estimate and the $4.5 billion actual is described only qualitatively in the reviewed passages",
+        "Any further margin or cost sensitivity depends on the undisclosed composition of remaining H20 reserves"
+      ],
+      "direction": "possible further margin or cost sensitivity depending on composition of remaining H20 reserves",
+      "magnitude": "not estimable from evidence",
+      "horizon": "unknown",
+      "confidence": {
+        "level": "low",
+        "rationale": "Sources describe the difference only qualitatively (re-use of materials); no line-item reconciliation was reviewed"
+      },
+      "falsification_conditions": [
+        "A disclosed line-item reconciliation of the estimated versus actual charge that attributes the difference differently than material re-use"
+      ],
+      "claim_ids": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "evidence_ids": [
+        "NVDA-8K-20250415",
+        "NVDA-CFO-20250528"
+      ]
+    },
+    {
+      "kind": "conditional",
+      "label": "H20 revenue not shipped could later be recognized",
+      "assumptions": [
+        "The $2.5 billion of unshipped H20 revenue is not stated to be permanently forgone",
+        "Licensing outcomes could permit later shipment"
+      ],
+      "direction": "possible future revenue recovery if licensing permits shipment",
+      "magnitude": "not estimable from evidence",
+      "horizon": "unknown",
+      "confidence": {
+        "level": "low",
+        "rationale": "Reviewed passages do not address future licensing outcomes or shipment timing"
+      },
+      "falsification_conditions": [
+        "Disclosure that the unshipped H20 revenue is permanently forgone or written off"
+      ],
+      "claim_ids": [
+        "C5",
+        "C6"
+      ],
+      "evidence_ids": [
+        "NVDA-CFO-20250528"
+      ]
+    }
+  ],
+  "observed_outcomes": [
+    "In its May 28, 2025 results commentary, NVIDIA reported that it incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations. NVIDIA explained that the $4.5 billion charge was less than initially anticipated because it was able to re-use certain materials."
+  ],
+  "uncertainties": [
+    "The April 8-K describes the charge as 'up to approximately $5.5 billion'; the precise initial point estimate and its composition by line item are not disclosed in the read passages.",
+    "The May commentary reconciles the reported $4.5 billion to the earlier expectation qualitatively (material re-use) but the read passage does not quantify the components of the difference.",
+    "Only page 2 of each source was available; other disclosures (e.g., 10-Q detail, full CFO commentary) were not reviewed.",
+    "External coverage of the disclosure was not assessed; only the local corpus was searched."
+  ],
+  "narrative_links": {
+    "event_summary": {
+      "claim_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "basis": "accepted_facts"
+    },
+    "company_exposure": {
+      "claim_ids": [
+        "C1",
+        "C3",
+        "C5",
+        "C6"
+      ],
+      "basis": "accepted_facts"
+    },
+    "transmission_channels[0]": {
+      "claim_ids": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "basis": "conditional_interpretation",
+      "assumptions": [
+        "The $5.5 billion figure represents an upper bound rather than a midpoint estimate",
+        "No other cost offsets or accrual reversals materially affect the charge comparison"
+      ]
+    },
+    "falsification_conditions[0]": {
+      "claim_ids": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "basis": "conditional_interpretation"
+    },
+    "falsification_conditions[1]": {
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "basis": "conditional_interpretation"
+    },
+    "confidence": {
+      "claim_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "basis": "model_assessment_of_evidence"
+    },
+    "observed_outcomes[0]": {
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "basis": "accepted_facts"
+    },
+    "scenarios[0]": {
+      "claim_ids": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "basis": "conditional_hypothesis"
+    },
+    "scenarios[1]": {
+      "claim_ids": [
+        "C5",
+        "C6"
+      ],
+      "basis": "conditional_hypothesis"
+    }
+  },
+  "withheld_statements": [],
+  "brief_warnings": [
+    "A financial claim is missing structured measure, period and basis"
+  ],
+  "evidence_access": {
+    "company_researcher": {
+      "direct_reads": [
+        "NVDA-8K-20250415",
+        "NVDA-CFO-20250528"
+      ],
+      "received_passages": []
+    },
+    "event_researcher": {
+      "direct_reads": [
+        "NVDA-8K-20250415",
+        "NVDA-CFO-20250528"
+      ],
+      "received_passages": []
+    },
+    "impact_analyst": {
+      "direct_reads": [],
+      "received_passages": [
+        {
+          "from_role": "event_researcher",
+          "claim_id": "C1",
+          "evidence_id": "NVDA-8K-20250415",
+          "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves."
+        },
+        {
+          "from_role": "event_researcher",
+          "claim_id": "C2",
+          "evidence_id": "NVDA-8K-20250415",
+          "quote": "The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025."
+        },
+        {
+          "from_role": "event_researcher",
+          "claim_id": "C3",
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished."
+        },
+        {
+          "from_role": "event_researcher",
+          "claim_id": "C4",
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials."
+        },
+        {
+          "from_role": "company_researcher",
+          "claim_id": "C1",
+          "evidence_id": "NVDA-8K-20250415",
+          "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves."
+        },
+        {
+          "from_role": "company_researcher",
+          "claim_id": "C2",
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished."
+        },
+        {
+          "from_role": "company_researcher",
+          "claim_id": "C3",
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials."
+        },
+        {
+          "from_role": "company_researcher",
+          "claim_id": "C4",
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "Sales of our H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements."
+        },
+        {
+          "from_role": "company_researcher",
+          "claim_id": "C5",
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "We were unable to ship an additional $2.5 billion of H20 revenue in the first quarter."
+        },
+        {
+          "from_role": "company_researcher",
+          "claim_id": "C6",
+          "evidence_id": "NVDA-CFO-20250528",
+          "quote": "GAAP gross margin was 60.5%, and GAAP diluted earnings per share was $0.76."
+        }
+      ]
+    },
+    "verifier": {
+      "direct_reads": [
+        "NVDA-8K-20250415",
+        "NVDA-CFO-20250528"
+      ],
+      "received_passages": []
+    }
+  },
+  "source_coverage": {
+    "status": "local_only",
+    "providers": [],
+    "message": "Only the registered local corpus was searched; external coverage not assessed."
+  },
+  "verifier": {
+    "blocking_issues": [],
+    "notes": [
+      "C1\u2013C6 quotes verified as exact contiguous substrings of the two read pages; amounts, dates, units, periods, and basis (estimated for C1, actual for C3/C5/C6) are consistent with evidence.",
+      "C2 is supported: the 8-K page 2 states the first quarter of fiscal year 2026 ends on April 27, 2025.",
+      "transmission_channels[0] correctly labeled as conditional interpretation and its assumption ('up to approximately $5.5 billion' as upper bound) is entailed by C1's wording.",
+      "Scenarios are unresolved conditional hypotheses at assessment time (composition of reserve difference; potential later shipment of unshipped H20 revenue); magnitudes properly marked not estimable; claim/evidence links valid.",
+      "No stock-price inference appears in the draft; the request to avoid that is satisfied.",
+      "scenarios[1] assumptions lean on licensing outcomes not covered by read passages, but they are explicitly framed as assumptions and low confidence, not reported facts; falsification condition present.",
+      "Minor observation: C6 financial_facts labels 'revenue unable to be shipped' with basis actual, which matches the passage's reported figure; acceptable.",
+      "Uncertainties appropriately note only single pages reviewed."
+    ]
+  },
+  "error": null,
+  "metrics": {
+    "elapsed_seconds": 33.153,
+    "model_calls": 17,
+    "usage": [
+      {
+        "prompt_tokens": 479,
+        "completion_tokens": 29,
+        "total_tokens": 508,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 479
+      },
+      {
+        "prompt_tokens": 559,
+        "completion_tokens": 88,
+        "total_tokens": 647,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 175
+      },
+      {
+        "prompt_tokens": 616,
+        "completion_tokens": 25,
+        "total_tokens": 641,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 616
+      },
+      {
+        "prompt_tokens": 625,
+        "completion_tokens": 30,
+        "total_tokens": 655,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 625
+      },
+      {
+        "prompt_tokens": 1011,
+        "completion_tokens": 20,
+        "total_tokens": 1031,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 499
+      },
+      {
+        "prompt_tokens": 1025,
+        "completion_tokens": 20,
+        "total_tokens": 1045,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 513
+      },
+      {
+        "prompt_tokens": 1743,
+        "completion_tokens": 19,
+        "total_tokens": 1762,
+        "prompt_tokens_details": {
+          "cached_tokens": 1024
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 719
+      },
+      {
+        "prompt_tokens": 1757,
+        "completion_tokens": 19,
+        "total_tokens": 1776,
+        "prompt_tokens_details": {
+          "cached_tokens": 1024
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 733
+      },
+      {
+        "prompt_tokens": 2729,
+        "completion_tokens": 7,
+        "total_tokens": 2736,
+        "prompt_tokens_details": {
+          "cached_tokens": 1664
+        },
+        "prompt_cache_hit_tokens": 1664,
+        "prompt_cache_miss_tokens": 1065
+      },
+      {
+        "prompt_tokens": 2743,
+        "completion_tokens": 7,
+        "total_tokens": 2750,
+        "prompt_tokens_details": {
+          "cached_tokens": 1664
+        },
+        "prompt_cache_hit_tokens": 1664,
+        "prompt_cache_miss_tokens": 1079
+      },
+      {
+        "prompt_tokens": 2800,
+        "completion_tokens": 660,
+        "total_tokens": 3460,
+        "prompt_tokens_details": {
+          "cached_tokens": 2560
+        },
+        "prompt_cache_hit_tokens": 2560,
+        "prompt_cache_miss_tokens": 240
+      },
+      {
+        "prompt_tokens": 2786,
+        "completion_tokens": 1112,
+        "total_tokens": 3898,
+        "prompt_tokens_details": {
+          "cached_tokens": 2560
+        },
+        "prompt_cache_hit_tokens": 2560,
+        "prompt_cache_miss_tokens": 226
+      },
+      {
+        "prompt_tokens": 5876,
+        "completion_tokens": 6,
+        "total_tokens": 5882,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 5876
+      },
+      {
+        "prompt_tokens": 5921,
+        "completion_tokens": 1544,
+        "total_tokens": 7465,
+        "prompt_tokens_details": {
+          "cached_tokens": 5760
+        },
+        "prompt_cache_hit_tokens": 5760,
+        "prompt_cache_miss_tokens": 161
+      },
+      {
+        "prompt_tokens": 6392,
+        "completion_tokens": 430,
+        "total_tokens": 6822,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 6392
+      },
+      {
+        "prompt_tokens": 3222,
+        "completion_tokens": 1544,
+        "total_tokens": 4766,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 2710
+      },
+      {
+        "prompt_tokens": 6411,
+        "completion_tokens": 269,
+        "total_tokens": 6680,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 6155
+      }
+    ],
+    "eligible_documents": 3,
+    "accepted_claims": 6,
+    "rejected_claims_count": 0,
+    "withheld_statements_count": 0,
+    "accuracy": "not_measured",
+    "cost": "not_priced"
+  },
+  "model_config": {
+    "model": "deepseek-flash",
+    "json_mode": true,
+    "thinking_mode": "disabled",
+    "token_field": "max_tokens",
+    "max_output_tokens": 3500,
+    "max_calls": 24,
+    "seconds": 180
+  },
+  "source_retrieval_enabled": false,
+  "corpus_sha256": "508d517fb01b88b545127ae21bf550f25d695241237a098605c7b39c4860fadc",
+  "events": [
+    {
+      "elapsed_seconds": 0.0,
+      "role": "harness",
+      "action": "source_coverage",
+      "detail": {
+        "status": "local_only",
+        "providers": [],
+        "message": "Only the registered local corpus was searched; external coverage not assessed."
+      }
+    },
+    {
+      "elapsed_seconds": 0.0,
+      "role": "harness",
+      "action": "eligibility",
+      "detail": {
+        "eligible": [
+          "NVDA-8K-20250415",
+          "NVDA-8K-20220831",
+          "NVDA-CFO-20250528"
+        ],
+        "excluded_count": 1
+      }
+    },
+    {
+      "elapsed_seconds": 0.997,
+      "role": "coordinator",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 0.997,
+      "role": "coordinator",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "NVIDIA April 2025 H20 charge estimate first quarter fiscal 2026 results May 2025"
+      }
+    },
+    {
+      "elapsed_seconds": 0.997,
+      "role": "coordinator",
+      "action": "action_rejected",
+      "detail": {
+        "action": "search"
+      }
+    },
+    {
+      "elapsed_seconds": 2.267,
+      "role": "coordinator",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 2.267,
+      "role": "coordinator",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "event_task": "Verify the April 2025 disclosed estimate of the H20-related charge (amount, period, basis) and compare it with the charge actually reported in NVIDIA's May 2025 results.",
+          "company_task": "Assess NVIDIA's reported H20 exposure, distinguishing preliminary April estimates from May actuals by date and measure; do not infer stock-price effects."
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 3.176,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 3.176,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "NVIDIA H20 charge April 2025 preliminary estimate May 2025 actual results"
+      }
+    },
+    {
+      "elapsed_seconds": 3.177,
+      "role": "company_researcher",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "NVIDIA H20 charge April 2025 preliminary estimate May 2025 actual results"
+        },
+        "result": [
+          {
+            "id": "NVDA-8K-20250415",
+            "title": "NVIDIA H20 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2025-04-15",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events. On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including H"
+          },
+          {
+            "id": "NVDA-8K-20220831",
+            "title": "NVIDIA A100 H100 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2022-08-31",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective i"
+          },
+          {
+            "id": "NVDA-CFO-20250528",
+            "title": "NVIDIA H20 realized charge and revenue update",
+            "kind": "primary_pdf_page",
+            "published_date": "2025-05-28",
+            "section": "PDF page 2",
+            "preview": "Revenue by Market Platform ($ in millions) Q1 FY26 Q4 FY25 Q1 FY25 Q/Q Y/Y Data Center $39,112 $35,580 $22,563 10 % 73 % Compute 34,155 32,556 19,392 5 % 76 % Networking 4,957 3,02"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 3.25,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 3.25,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "NVIDIA H20 charge April 2025 estimate $5.5 billion May 2025 results reported charge"
+      }
+    },
+    {
+      "elapsed_seconds": 3.252,
+      "role": "event_researcher",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "NVIDIA H20 charge April 2025 estimate $5.5 billion May 2025 results reported charge"
+        },
+        "result": [
+          {
+            "id": "NVDA-8K-20250415",
+            "title": "NVIDIA H20 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2025-04-15",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events. On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including H"
+          },
+          {
+            "id": "NVDA-CFO-20250528",
+            "title": "NVIDIA H20 realized charge and revenue update",
+            "kind": "primary_pdf_page",
+            "published_date": "2025-05-28",
+            "section": "PDF page 2",
+            "preview": "Revenue by Market Platform ($ in millions) Q1 FY26 Q4 FY25 Q1 FY25 Q/Q Y/Y Data Center $39,112 $35,580 $22,563 10 % 73 % Compute 34,155 32,556 19,392 5 % 76 % Networking 4,957 3,02"
+          },
+          {
+            "id": "NVDA-8K-20220831",
+            "title": "NVIDIA A100 H100 export license disclosure",
+            "kind": "primary_pdf_page",
+            "published_date": "2022-08-31",
+            "section": "PDF page 2",
+            "preview": "Item 8.01 Other Events On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective i"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 3.906,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 3.906,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "read",
+        "id": "NVDA-8K-20250415"
+      }
+    },
+    {
+      "elapsed_seconds": 3.906,
+      "role": "company_researcher",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-8K-20250415"
+        },
+        "result": {
+          "id": "NVDA-8K-20250415",
+          "ticker": "NVDA",
+          "title": "NVIDIA H20 export license disclosure",
+          "published_date": "2025-04-15",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events. On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of the Company\u2019s H20 integrated circuits and any other circuits achieving the H20\u2019s memory bandwidth, interconnect bandwidth, or combination thereof. The USG indicated that the license requirement addresses the risk that the covered products may be used in, or diverted to, a supercomputer in China. On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future. The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025. First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves. Certain statements in this Current Report on Form 8-K including statements regarding the USG\u2019s intentions and the impact of the license requirement on the Company\u2019s first quarter financial results are forward-looking statements that are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic conditions; our reliance on third parties to manufacture, assemble, package and test our products; the impact of technological development and competition; development of new products and technologies or enhancements to our existing product and technologies; market acceptance of our products or our partners\u2019 products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of our products or technologies when integrated into systems; as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q. Copies of reports filed with the SEC are posted on the company\u2019s website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.",
+          "snapshot": "data/sources/nvda_2025_8k.pdf",
+          "snapshot_sha256": "b25fb3a80890ec240935b7b70e68764d9bf3af0b1f9456b1b01f18e1072faea3"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 4.137,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 4.137,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "read",
+        "id": "NVDA-8K-20250415"
+      }
+    },
+    {
+      "elapsed_seconds": 4.137,
+      "role": "event_researcher",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-8K-20250415"
+        },
+        "result": {
+          "id": "NVDA-8K-20250415",
+          "ticker": "NVDA",
+          "title": "NVIDIA H20 export license disclosure",
+          "published_date": "2025-04-15",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events. On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of the Company\u2019s H20 integrated circuits and any other circuits achieving the H20\u2019s memory bandwidth, interconnect bandwidth, or combination thereof. The USG indicated that the license requirement addresses the risk that the covered products may be used in, or diverted to, a supercomputer in China. On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future. The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025. First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves. Certain statements in this Current Report on Form 8-K including statements regarding the USG\u2019s intentions and the impact of the license requirement on the Company\u2019s first quarter financial results are forward-looking statements that are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic conditions; our reliance on third parties to manufacture, assemble, package and test our products; the impact of technological development and competition; development of new products and technologies or enhancements to our existing product and technologies; market acceptance of our products or our partners\u2019 products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of our products or technologies when integrated into systems; as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q. Copies of reports filed with the SEC are posted on the company\u2019s website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.",
+          "snapshot": "data/sources/nvda_2025_8k.pdf",
+          "snapshot_sha256": "b25fb3a80890ec240935b7b70e68764d9bf3af0b1f9456b1b01f18e1072faea3"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 4.879,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 4.879,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "read",
+        "id": "NVDA-CFO-20250528"
+      }
+    },
+    {
+      "elapsed_seconds": 4.879,
+      "role": "company_researcher",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-CFO-20250528"
+        },
+        "result": {
+          "id": "NVDA-CFO-20250528",
+          "ticker": "NVDA",
+          "title": "NVIDIA H20 realized charge and revenue update",
+          "published_date": "2025-05-28",
+          "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Revenue by Market Platform ($ in millions) Q1 FY26 Q4 FY25 Q1 FY25 Q/Q Y/Y Data Center $39,112 $35,580 $22,563 10 % 73 % Compute 34,155 32,556 19,392 5 % 76 % Networking 4,957 3,024 3,171 64 % 56 % Gaming 3,763 2,544 2,647 48 % 42 % Professional Visualization 509 511 427 \u2014 19 % Automotive 567 570 329 (1) % 72 % OEM and Other 111 126 78 (12) % 42 % Total $44,062 $39,331 $26,044 12 % 69 % We specialize in markets where our computing platforms can provide tremendous acceleration for applications. These platforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our platforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and Automotive. On April 9, 2025, we were informed by the U.S. government that a license is required for exports of our H20 products into the China market. As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished. The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials. Sales of our H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements. We were unable to ship an additional $2.5 billion of H20 revenue in the first quarter. GAAP gross margin was 60.5%, and GAAP diluted earnings per share was $0.76. Excluding the $4.5 billion charge and related tax impact, first quarter non-GAAP gross margin would have been 71.3% and non-GAAP diluted earnings per share would have been $0.96. Revenue Revenue for the first quarter was $44.1 billion, up 69% from a year ago and up 12% sequentially. Data Center revenue for the first quarter was $39.1 billion, up 73% from a year ago and up 10% sequentially. The strong year-on-year and sequential growth was driven by demand for our accelerated computing platform used for large language models, recommendation engines, and generative and agentic AI applications. We saw our Blackwell architecture ramp expand to all customer categories, while large cloud service providers remained our largest at just under 50% of Data Center revenue. Data Center compute revenue was $34.2 billion, up 76% from a year ago and up 5% sequentially. Networking revenue was $5.0 billion, up 56% from a year ago and up 64% sequentially, driven by the growth of NVLink compute fabric in our GB200 systems and continued adoption of Ethernet for AI solutions at cloud service providers and consumer internet companies. Gaming revenue for the first quarter was a record, up 42% from a year ago and up 48% sequentially, driven by sales of our Blackwell architecture, the fastest ramp in company history. Professional Visualization revenue for the first quarter was up 19% from a year ago and flat sequentially. The increase from a year ago was driven by broader adoption of Ada RTX workstation GPUs, addressing workflows in AI acceleration, real-time graphics rendering and data simulation. Automotive revenue for the first quarter was up 72% from a year ago and down 1% sequentially. The increase from a year ago was driven by sales of our self-driving platforms.",
+          "snapshot": "data/sources/nvda_2025_results.pdf",
+          "snapshot_sha256": "7adc4370281c7185649f3f2d9ef7eb37c34de6de4a8e481bfb45d160410f6d8e"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 4.989,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 4.989,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "read",
+        "id": "NVDA-CFO-20250528"
+      }
+    },
+    {
+      "elapsed_seconds": 4.989,
+      "role": "event_researcher",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-CFO-20250528"
+        },
+        "result": {
+          "id": "NVDA-CFO-20250528",
+          "ticker": "NVDA",
+          "title": "NVIDIA H20 realized charge and revenue update",
+          "published_date": "2025-05-28",
+          "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Revenue by Market Platform ($ in millions) Q1 FY26 Q4 FY25 Q1 FY25 Q/Q Y/Y Data Center $39,112 $35,580 $22,563 10 % 73 % Compute 34,155 32,556 19,392 5 % 76 % Networking 4,957 3,024 3,171 64 % 56 % Gaming 3,763 2,544 2,647 48 % 42 % Professional Visualization 509 511 427 \u2014 19 % Automotive 567 570 329 (1) % 72 % OEM and Other 111 126 78 (12) % 42 % Total $44,062 $39,331 $26,044 12 % 69 % We specialize in markets where our computing platforms can provide tremendous acceleration for applications. These platforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our platforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and Automotive. On April 9, 2025, we were informed by the U.S. government that a license is required for exports of our H20 products into the China market. As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished. The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials. Sales of our H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements. We were unable to ship an additional $2.5 billion of H20 revenue in the first quarter. GAAP gross margin was 60.5%, and GAAP diluted earnings per share was $0.76. Excluding the $4.5 billion charge and related tax impact, first quarter non-GAAP gross margin would have been 71.3% and non-GAAP diluted earnings per share would have been $0.96. Revenue Revenue for the first quarter was $44.1 billion, up 69% from a year ago and up 12% sequentially. Data Center revenue for the first quarter was $39.1 billion, up 73% from a year ago and up 10% sequentially. The strong year-on-year and sequential growth was driven by demand for our accelerated computing platform used for large language models, recommendation engines, and generative and agentic AI applications. We saw our Blackwell architecture ramp expand to all customer categories, while large cloud service providers remained our largest at just under 50% of Data Center revenue. Data Center compute revenue was $34.2 billion, up 76% from a year ago and up 5% sequentially. Networking revenue was $5.0 billion, up 56% from a year ago and up 64% sequentially, driven by the growth of NVLink compute fabric in our GB200 systems and continued adoption of Ethernet for AI solutions at cloud service providers and consumer internet companies. Gaming revenue for the first quarter was a record, up 42% from a year ago and up 48% sequentially, driven by sales of our Blackwell architecture, the fastest ramp in company history. Professional Visualization revenue for the first quarter was up 19% from a year ago and flat sequentially. The increase from a year ago was driven by broader adoption of Ada RTX workstation GPUs, addressing workflows in AI acceleration, real-time graphics rendering and data simulation. Automotive revenue for the first quarter was up 72% from a year ago and down 1% sequentially. The increase from a year ago was driven by sales of our self-driving platforms.",
+          "snapshot": "data/sources/nvda_2025_results.pdf",
+          "snapshot_sha256": "7adc4370281c7185649f3f2d9ef7eb37c34de6de4a8e481bfb45d160410f6d8e"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 5.696,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 5.697,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "coverage"
+      }
+    },
+    {
+      "elapsed_seconds": 5.697,
+      "role": "company_researcher",
+      "action": "coverage",
+      "detail": {
+        "arguments": {
+          "action": "coverage"
+        },
+        "result": {
+          "status": "local_only",
+          "providers": [],
+          "message": "Only the registered local corpus was searched; external coverage not assessed."
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 5.817,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 5.817,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "coverage"
+      }
+    },
+    {
+      "elapsed_seconds": 5.817,
+      "role": "event_researcher",
+      "action": "coverage",
+      "detail": {
+        "arguments": {
+          "action": "coverage"
+        },
+        "result": {
+          "status": "local_only",
+          "providers": [],
+          "message": "Only the registered local corpus was searched; external coverage not assessed."
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 9.158,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 9.159,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "text": "On April 15, 2025, NVIDIA disclosed that its first quarter of fiscal year 2026 results were expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-8K-20250415",
+                  "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20-related charges (inventory, purchase commitments, and related reserves)",
+                  "value": "5.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "estimated"
+                }
+              ]
+            },
+            {
+              "claim_id": "C2",
+              "text": "NVIDIA stated that the April 2025 charge estimate concerned its first quarter of fiscal year 2026, which ended on April 27, 2025.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-8K-20250415",
+                  "quote": "The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025."
+                }
+              ],
+              "financial_facts": []
+            },
+            {
+              "claim_id": "C3",
+              "text": "In its May 28, 2025 results commentary, NVIDIA reported that it incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 excess inventory and purchase obligations charge",
+                  "value": "4.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            },
+            {
+              "claim_id": "C4",
+              "text": "NVIDIA explained that the $4.5 billion charge was less than initially anticipated because it was able to re-use certain materials.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials."
+                }
+              ],
+              "financial_facts": []
+            }
+          ],
+          "scenarios": [],
+          "uncertainties": [
+            "The April 8-K describes the charge as 'up to approximately $5.5 billion', so the precise initial point estimate and its composition by line item are not disclosed in the read passages.",
+            "The May commentary reconciles the reported $4.5 billion to the earlier expectation qualitatively (material re-use) but the read passage does not quantify the components of the $1.0 billion difference.",
+            "Only page 2 of each source was available; other disclosures (e.g., 10-Q detail, full CFO commentary) were not reviewed.",
+            "External coverage of the disclosure was not assessed; only the local corpus was searched."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 10.12,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 10.12,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "text": "On April 15, 2025, NVIDIA disclosed that first quarter fiscal 2026 results were expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-8K-20250415",
+                  "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 inventory and purchase commitment charges (preliminary estimate)",
+                  "value": "5.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "estimated"
+                }
+              ]
+            },
+            {
+              "claim_id": "C2",
+              "text": "On May 28, 2025, NVIDIA reported that it incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 excess inventory and purchase obligation charge (reported actual)",
+                  "value": "4.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            },
+            {
+              "claim_id": "C3",
+              "text": "NVIDIA stated the $4.5 billion charge was less than initially anticipated because it was able to re-use certain materials.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials."
+                }
+              ],
+              "financial_facts": []
+            },
+            {
+              "claim_id": "C4",
+              "text": "Sales of NVIDIA's H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "Sales of our H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 product sales (pre-licensing requirement)",
+                  "value": "4.6",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            },
+            {
+              "claim_id": "C5",
+              "text": "NVIDIA was unable to ship an additional $2.5 billion of H20 revenue in the first quarter of fiscal 2026.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "We were unable to ship an additional $2.5 billion of H20 revenue in the first quarter."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 revenue unable to be shipped",
+                  "value": "2.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            },
+            {
+              "claim_id": "C6",
+              "text": "NVIDIA's GAAP gross margin was 60.5% and GAAP diluted earnings per share was $0.76 in the first quarter of fiscal 2026.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "GAAP gross margin was 60.5%, and GAAP diluted earnings per share was $0.76."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "GAAP gross margin",
+                  "value": "60.5",
+                  "currency": "N/A",
+                  "unit": "percent",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                },
+                {
+                  "measure": "GAAP diluted earnings per share",
+                  "value": "0.76",
+                  "currency": "USD",
+                  "unit": "per share",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            }
+          ],
+          "scenarios": [],
+          "uncertainties": [
+            "The April 15, 2025 disclosure states an 'up to approximately' figure; the exact components (inventory versus purchase commitments versus reserves) are not itemized.",
+            "The May 28, 2025 source does not reconcile line-by-line the $5.5 billion preliminary estimate to the $4.5 billion actual beyond attributing the difference to re-use of certain materials.",
+            "Sales of H20 products ($4.6 billion) and unable-to-ship revenue ($2.5 billion) are not defined as to whether they overlap with the charge base."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 10.123,
+      "role": "harness",
+      "action": "handoff",
+      "detail": {
+        "from_role": "event_researcher",
+        "to_role": "impact_analyst",
+        "accepted_claim_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "rejected_claims": []
+      }
+    },
+    {
+      "elapsed_seconds": 10.125,
+      "role": "harness",
+      "action": "handoff",
+      "detail": {
+        "from_role": "company_researcher",
+        "to_role": "impact_analyst",
+        "accepted_claim_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "rejected_claims": []
+      }
+    },
+    {
+      "elapsed_seconds": 11.307,
+      "role": "impact_analyst",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 11.307,
+      "role": "impact_analyst",
+      "action": "model_output",
+      "detail": {
+        "action": "coverage"
+      }
+    },
+    {
+      "elapsed_seconds": 11.307,
+      "role": "impact_analyst",
+      "action": "coverage",
+      "detail": {
+        "arguments": {
+          "action": "coverage"
+        },
+        "result": {
+          "status": "local_only",
+          "providers": [],
+          "message": "Only the registered local corpus was searched; external coverage not assessed."
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 21.749,
+      "role": "impact_analyst",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 21.75,
+      "role": "impact_analyst",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "text": "On April 15, 2025, NVIDIA disclosed that its first quarter of fiscal year 2026 results were expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-8K-20250415",
+                  "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20-related charges (inventory, purchase commitments, and related reserves)",
+                  "value": "5.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "estimated"
+                }
+              ]
+            },
+            {
+              "claim_id": "C2",
+              "text": "NVIDIA stated that the April 2025 charge estimate concerned its first quarter of fiscal year 2026, which ended on April 27, 2025.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-8K-20250415",
+                  "quote": "The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025."
+                }
+              ],
+              "financial_facts": []
+            },
+            {
+              "claim_id": "C3",
+              "text": "In its May 28, 2025 results commentary, NVIDIA reported that it incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 excess inventory and purchase obligations charge",
+                  "value": "4.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            },
+            {
+              "claim_id": "C4",
+              "text": "NVIDIA explained that the $4.5 billion charge was less than initially anticipated because it was able to re-use certain materials.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials."
+                }
+              ],
+              "financial_facts": []
+            },
+            {
+              "claim_id": "C5",
+              "text": "Sales of NVIDIA's H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "Sales of our H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 product sales (pre-licensing requirement)",
+                  "value": "4.6",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            },
+            {
+              "claim_id": "C6",
+              "text": "NVIDIA was unable to ship an additional $2.5 billion of H20 revenue in the first quarter of fiscal 2026.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "We were unable to ship an additional $2.5 billion of H20 revenue in the first quarter."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 revenue unable to be shipped",
+                  "value": "2.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            }
+          ],
+          "event_summary": {
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ]
+          },
+          "company_exposure": {
+            "claim_ids": [
+              "C1",
+              "C3",
+              "C5",
+              "C6"
+            ]
+          },
+          "observed_outcomes": [
+            {
+              "claim_ids": [
+                "C3",
+                "C4"
+              ]
+            }
+          ],
+          "transmission_channels": [
+            {
+              "text": "Conditional interpretation, not a reported fact: a realized charge below the preliminary 'up to approximately' estimate would, all else equal, weigh less on reported gross margin than the disclosed upper bound implied.",
+              "claim_ids": [
+                "C1",
+                "C3",
+                "C4"
+              ],
+              "assumptions": [
+                "The $5.5 billion figure represents an upper bound rather than a midpoint estimate",
+                "No other cost offsets or accrual reversals materially affect the charge comparison"
+              ]
+            }
+          ],
+          "scenarios": [
+            {
+              "kind": "conditional",
+              "label": "Unquantified portion of the gap between the preliminary and realized charge",
+              "claim_ids": [
+                "C1",
+                "C3",
+                "C4"
+              ],
+              "assumptions": [
+                "The $1.0 billion difference between the 'up to approximately $5.5 billion' estimate and the $4.5 billion actual is not itemized in the reviewed passages",
+                "Arithmetic difference is interpretive, not a disclosed reconciliation"
+              ],
+              "direction": "possible further margin or cost sensitivity depending on composition of remaining H20 reserves",
+              "magnitude": "not estimable from evidence",
+              "horizon": "unknown",
+              "confidence": {
+                "level": "low",
+                "rationale": "Sources describe the difference only qualitatively (re-use of materials); no line-item reconciliation was reviewed"
+              },
+              "falsification_conditions": [
+                "A disclosed line-item reconciliation of the estimated versus actual charge that attributes the difference differently than material re-use"
+              ]
+            },
+            {
+              "kind": "conditional",
+              "label": "H20 revenue not shipped could later be recognized",
+              "claim_ids": [
+                "C5",
+                "C6"
+              ],
+              "assumptions": [
+                "The $2.5 billion of unshipped H20 revenue is not stated to be permanently forgone",
+                "Licensing outcomes could permit later shipment"
+              ],
+              "direction": "possible future revenue recovery if licensing permits shipment",
+              "magnitude": "not estimable from evidence",
+              "horizon": "unknown",
+              "confidence": {
+                "level": "low",
+                "rationale": "Reviewed passages do not address future licensing outcomes or shipment timing"
+              },
+              "falsification_conditions": [
+                "Disclosure that the unshipped H20 revenue is permanently forgone or written off"
+              ]
+            }
+          ],
+          "confidence": {
+            "level": "medium",
+            "rationale": "Charge figures and dates are supported by primary company disclosures read directly; however only single pages were reviewed and the estimate-to-actual reconciliation is qualitative",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "C6"
+            ]
+          },
+          "falsification_conditions": [
+            {
+              "text": "A filing or commentary quantifying the components of the difference between the preliminary $5.5 billion estimate and the $4.5 billion actual in a way inconsistent with material re-use",
+              "claim_ids": [
+                "C1",
+                "C3",
+                "C4"
+              ]
+            },
+            {
+              "text": "Disclosure that the April figure was a point estimate rather than an upper bound, altering the comparison",
+              "claim_ids": [
+                "C1",
+                "C3"
+              ]
+            }
+          ],
+          "uncertainties": [
+            "The April 8-K describes the charge as 'up to approximately $5.5 billion'; the precise initial point estimate and its composition by line item are not disclosed in the read passages.",
+            "The May commentary reconciles the reported $4.5 billion to the earlier expectation qualitatively (material re-use) but the read passage does not quantify the components of the difference.",
+            "Only page 2 of each source was available; other disclosures (e.g., 10-Q detail, full CFO commentary) were not reviewed.",
+            "External coverage of the disclosure was not assessed; only the local corpus was searched."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 21.756,
+      "role": "verifier",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-8K-20250415"
+        },
+        "result": {
+          "id": "NVDA-8K-20250415",
+          "ticker": "NVDA",
+          "title": "NVIDIA H20 export license disclosure",
+          "published_date": "2025-04-15",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events. On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of the Company\u2019s H20 integrated circuits and any other circuits achieving the H20\u2019s memory bandwidth, interconnect bandwidth, or combination thereof. The USG indicated that the license requirement addresses the risk that the covered products may be used in, or diverted to, a supercomputer in China. On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future. The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025. First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves. Certain statements in this Current Report on Form 8-K including statements regarding the USG\u2019s intentions and the impact of the license requirement on the Company\u2019s first quarter financial results are forward-looking statements that are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic conditions; our reliance on third parties to manufacture, assemble, package and test our products; the impact of technological development and competition; development of new products and technologies or enhancements to our existing product and technologies; market acceptance of our products or our partners\u2019 products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of our products or technologies when integrated into systems; as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q. Copies of reports filed with the SEC are posted on the company\u2019s website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.",
+          "snapshot": "data/sources/nvda_2025_8k.pdf",
+          "snapshot_sha256": "b25fb3a80890ec240935b7b70e68764d9bf3af0b1f9456b1b01f18e1072faea3"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 21.756,
+      "role": "verifier",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-CFO-20250528"
+        },
+        "result": {
+          "id": "NVDA-CFO-20250528",
+          "ticker": "NVDA",
+          "title": "NVIDIA H20 realized charge and revenue update",
+          "published_date": "2025-05-28",
+          "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Revenue by Market Platform ($ in millions) Q1 FY26 Q4 FY25 Q1 FY25 Q/Q Y/Y Data Center $39,112 $35,580 $22,563 10 % 73 % Compute 34,155 32,556 19,392 5 % 76 % Networking 4,957 3,024 3,171 64 % 56 % Gaming 3,763 2,544 2,647 48 % 42 % Professional Visualization 509 511 427 \u2014 19 % Automotive 567 570 329 (1) % 72 % OEM and Other 111 126 78 (12) % 42 % Total $44,062 $39,331 $26,044 12 % 69 % We specialize in markets where our computing platforms can provide tremendous acceleration for applications. These platforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our platforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and Automotive. On April 9, 2025, we were informed by the U.S. government that a license is required for exports of our H20 products into the China market. As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished. The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials. Sales of our H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements. We were unable to ship an additional $2.5 billion of H20 revenue in the first quarter. GAAP gross margin was 60.5%, and GAAP diluted earnings per share was $0.76. Excluding the $4.5 billion charge and related tax impact, first quarter non-GAAP gross margin would have been 71.3% and non-GAAP diluted earnings per share would have been $0.96. Revenue Revenue for the first quarter was $44.1 billion, up 69% from a year ago and up 12% sequentially. Data Center revenue for the first quarter was $39.1 billion, up 73% from a year ago and up 10% sequentially. The strong year-on-year and sequential growth was driven by demand for our accelerated computing platform used for large language models, recommendation engines, and generative and agentic AI applications. We saw our Blackwell architecture ramp expand to all customer categories, while large cloud service providers remained our largest at just under 50% of Data Center revenue. Data Center compute revenue was $34.2 billion, up 76% from a year ago and up 5% sequentially. Networking revenue was $5.0 billion, up 56% from a year ago and up 64% sequentially, driven by the growth of NVLink compute fabric in our GB200 systems and continued adoption of Ethernet for AI solutions at cloud service providers and consumer internet companies. Gaming revenue for the first quarter was a record, up 42% from a year ago and up 48% sequentially, driven by sales of our Blackwell architecture, the fastest ramp in company history. Professional Visualization revenue for the first quarter was up 19% from a year ago and flat sequentially. The increase from a year ago was driven by broader adoption of Ada RTX workstation GPUs, addressing workflows in AI acceleration, real-time graphics rendering and data simulation. Automotive revenue for the first quarter was up 72% from a year ago and down 1% sequentially. The increase from a year ago was driven by sales of our self-driving platforms.",
+          "snapshot": "data/sources/nvda_2025_results.pdf",
+          "snapshot_sha256": "7adc4370281c7185649f3f2d9ef7eb37c34de6de4a8e481bfb45d160410f6d8e"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 25.05,
+      "role": "verifier",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 25.05,
+      "role": "verifier",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "blocking_issues": [],
+          "notes": [
+            "Event summary facts C1-C4 are entailed by the two page-2 passages: C1 quote and C2 (Q1 FY26 ends April 27, 2025) from the April 15 8-K; C3 (incurred $4.5B charge) and C4 (less than initially anticipated, re-use of materials) from the May 28 CFO commentary. Dates, measures (estimated vs actual) and periods are distinguished correctly.",
+            "C5 ($4.6B H20 sales pre-licensing) and C6 ($2.5B unshipped H20 revenue) are exact-substring supported; C6's period wording 'first quarter of fiscal 2026' is a reasonable restatement of 'the first quarter' given C2's period context, though the source sentence itself does not repeat the fiscal-year label.",
+            "company_exposure selects C1, C3, C5, C6 only, so factual sections contain no narrative text.",
+            "transmission_channels[0] is correctly framed as conditional interpretation and cites C1, C3, C4; the 'upper bound rather than midpoint' assumption is consistent with 'up to approximately', and falsification_conditions[1] guards against its misinterpretation.",
+            "scenarios[0] is a conditional, unresolved future question (later recognition of unshipped H20 revenue), magnitude 'not estimable', low confidence, claim_ids C5/C6 and evidence NVDA-CFO-20250528; the reviewed passages do not state the revenue is permanently forgone, so the scenario remains open.",
+            "The mechanically rejected $1.0 billion difference scenario is correctly excluded; the draft does not assert a quantified reconciliation, only the qualitative re-use explanation (C4). No stock-price inference is present in claims or scenarios.",
+            "Minor: uncertainties note 'only page 2 of each source was available'; C1-C6 rely only on page-2 content, so this does not weaken the cited support."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 30.618,
+      "role": "impact_analyst",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 30.618,
+      "role": "impact_analyst",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [
+            {
+              "claim_id": "C1",
+              "text": "On April 15, 2025, NVIDIA disclosed that its first quarter of fiscal year 2026 results were expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-8K-20250415",
+                  "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20-related charges (inventory, purchase commitments, and related reserves)",
+                  "value": "5.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "estimated"
+                }
+              ]
+            },
+            {
+              "claim_id": "C2",
+              "text": "NVIDIA stated that the April 2025 charge estimate concerned its first quarter of fiscal year 2026, which ended on April 27, 2025.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-8K-20250415",
+                  "quote": "The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025."
+                }
+              ],
+              "financial_facts": []
+            },
+            {
+              "claim_id": "C3",
+              "text": "In its May 28, 2025 results commentary, NVIDIA reported that it incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 excess inventory and purchase obligations charge",
+                  "value": "4.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            },
+            {
+              "claim_id": "C4",
+              "text": "NVIDIA explained that the $4.5 billion charge was less than initially anticipated because it was able to re-use certain materials.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials."
+                }
+              ],
+              "financial_facts": []
+            },
+            {
+              "claim_id": "C5",
+              "text": "Sales of NVIDIA's H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "Sales of our H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 product sales (pre-licensing requirement)",
+                  "value": "4.6",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            },
+            {
+              "claim_id": "C6",
+              "text": "NVIDIA was unable to ship an additional $2.5 billion of H20 revenue in the first quarter of fiscal 2026.",
+              "evidence_refs": [
+                {
+                  "evidence_id": "NVDA-CFO-20250528",
+                  "quote": "We were unable to ship an additional $2.5 billion of H20 revenue in the first quarter."
+                }
+              ],
+              "financial_facts": [
+                {
+                  "measure": "H20 revenue unable to be shipped",
+                  "value": "2.5",
+                  "currency": "USD",
+                  "unit": "billion",
+                  "period": "fiscal Q1 2026",
+                  "basis": "actual"
+                }
+              ]
+            }
+          ],
+          "event_summary": {
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ]
+          },
+          "company_exposure": {
+            "claim_ids": [
+              "C1",
+              "C3",
+              "C5",
+              "C6"
+            ]
+          },
+          "observed_outcomes": [
+            {
+              "claim_ids": [
+                "C3",
+                "C4"
+              ]
+            }
+          ],
+          "transmission_channels": [
+            {
+              "text": "Conditional interpretation, not a reported fact: a realized charge below the preliminary 'up to approximately' estimate would, all else equal, weigh less on reported gross margin than the disclosed upper bound implied.",
+              "claim_ids": [
+                "C1",
+                "C3",
+                "C4"
+              ],
+              "assumptions": [
+                "The $5.5 billion figure represents an upper bound rather than a midpoint estimate",
+                "No other cost offsets or accrual reversals materially affect the charge comparison"
+              ]
+            }
+          ],
+          "scenarios": [
+            {
+              "kind": "conditional",
+              "label": "Composition of the difference between the preliminary and realized charge",
+              "claim_ids": [
+                "C1",
+                "C3",
+                "C4"
+              ],
+              "assumptions": [
+                "The difference between the 'up to approximately $5.5 billion' estimate and the $4.5 billion actual is described only qualitatively in the reviewed passages",
+                "Any further margin or cost sensitivity depends on the undisclosed composition of remaining H20 reserves"
+              ],
+              "direction": "possible further margin or cost sensitivity depending on composition of remaining H20 reserves",
+              "magnitude": "not estimable from evidence",
+              "horizon": "unknown",
+              "confidence": {
+                "level": "low",
+                "rationale": "Sources describe the difference only qualitatively (re-use of materials); no line-item reconciliation was reviewed"
+              },
+              "falsification_conditions": [
+                "A disclosed line-item reconciliation of the estimated versus actual charge that attributes the difference differently than material re-use"
+              ]
+            },
+            {
+              "kind": "conditional",
+              "label": "H20 revenue not shipped could later be recognized",
+              "claim_ids": [
+                "C5",
+                "C6"
+              ],
+              "assumptions": [
+                "The $2.5 billion of unshipped H20 revenue is not stated to be permanently forgone",
+                "Licensing outcomes could permit later shipment"
+              ],
+              "direction": "possible future revenue recovery if licensing permits shipment",
+              "magnitude": "not estimable from evidence",
+              "horizon": "unknown",
+              "confidence": {
+                "level": "low",
+                "rationale": "Reviewed passages do not address future licensing outcomes or shipment timing"
+              },
+              "falsification_conditions": [
+                "Disclosure that the unshipped H20 revenue is permanently forgone or written off"
+              ]
+            }
+          ],
+          "confidence": {
+            "level": "medium",
+            "rationale": "Charge figures and dates are supported by primary company disclosures read directly; however only single pages were reviewed and the estimate-to-actual reconciliation is qualitative",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "C6"
+            ]
+          },
+          "falsification_conditions": [
+            {
+              "text": "A filing or commentary quantifying the components of the difference between the preliminary $5.5 billion estimate and the $4.5 billion actual in a way inconsistent with material re-use",
+              "claim_ids": [
+                "C1",
+                "C3",
+                "C4"
+              ]
+            },
+            {
+              "text": "Disclosure that the April figure was a point estimate rather than an upper bound, altering the comparison",
+              "claim_ids": [
+                "C1",
+                "C3"
+              ]
+            }
+          ],
+          "uncertainties": [
+            "The April 8-K describes the charge as 'up to approximately $5.5 billion'; the precise initial point estimate and its composition by line item are not disclosed in the read passages.",
+            "The May commentary reconciles the reported $4.5 billion to the earlier expectation qualitatively (material re-use) but the read passage does not quantify the components of the difference.",
+            "Only page 2 of each source was available; other disclosures (e.g., 10-Q detail, full CFO commentary) were not reviewed.",
+            "External coverage of the disclosure was not assessed; only the local corpus was searched."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 30.622,
+      "role": "verifier",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-8K-20250415"
+        },
+        "result": {
+          "id": "NVDA-8K-20250415",
+          "ticker": "NVDA",
+          "title": "NVIDIA H20 export license disclosure",
+          "published_date": "2025-04-15",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Item 8.01 Other Events. On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of the Company\u2019s H20 integrated circuits and any other circuits achieving the H20\u2019s memory bandwidth, interconnect bandwidth, or combination thereof. The USG indicated that the license requirement addresses the risk that the covered products may be used in, or diverted to, a supercomputer in China. On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future. The Company\u2019s first quarter of fiscal year 2026 ends on April 27, 2025. First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves. Certain statements in this Current Report on Form 8-K including statements regarding the USG\u2019s intentions and the impact of the license requirement on the Company\u2019s first quarter financial results are forward-looking statements that are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic conditions; our reliance on third parties to manufacture, assemble, package and test our products; the impact of technological development and competition; development of new products and technologies or enhancements to our existing product and technologies; market acceptance of our products or our partners\u2019 products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of our products or technologies when integrated into systems; as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q. Copies of reports filed with the SEC are posted on the company\u2019s website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.",
+          "snapshot": "data/sources/nvda_2025_8k.pdf",
+          "snapshot_sha256": "b25fb3a80890ec240935b7b70e68764d9bf3af0b1f9456b1b01f18e1072faea3"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 30.622,
+      "role": "verifier",
+      "action": "read",
+      "detail": {
+        "arguments": {
+          "action": "read",
+          "id": "NVDA-CFO-20250528"
+        },
+        "result": {
+          "id": "NVDA-CFO-20250528",
+          "ticker": "NVDA",
+          "title": "NVIDIA H20 realized charge and revenue update",
+          "published_date": "2025-05-28",
+          "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+          "section": "PDF page 2",
+          "page": 2,
+          "kind": "primary_pdf_page",
+          "text": "Revenue by Market Platform ($ in millions) Q1 FY26 Q4 FY25 Q1 FY25 Q/Q Y/Y Data Center $39,112 $35,580 $22,563 10 % 73 % Compute 34,155 32,556 19,392 5 % 76 % Networking 4,957 3,024 3,171 64 % 56 % Gaming 3,763 2,544 2,647 48 % 42 % Professional Visualization 509 511 427 \u2014 19 % Automotive 567 570 329 (1) % 72 % OEM and Other 111 126 78 (12) % 42 % Total $44,062 $39,331 $26,044 12 % 69 % We specialize in markets where our computing platforms can provide tremendous acceleration for applications. These platforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our platforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and Automotive. On April 9, 2025, we were informed by the U.S. government that a license is required for exports of our H20 products into the China market. As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase obligations as the demand for H20 diminished. The $4.5 billion charge was less than what we initially anticipated as we were able to re-use certain materials. Sales of our H20 products were $4.6 billion for the first quarter of fiscal 2026 prior to the new export licensing requirements. We were unable to ship an additional $2.5 billion of H20 revenue in the first quarter. GAAP gross margin was 60.5%, and GAAP diluted earnings per share was $0.76. Excluding the $4.5 billion charge and related tax impact, first quarter non-GAAP gross margin would have been 71.3% and non-GAAP diluted earnings per share would have been $0.96. Revenue Revenue for the first quarter was $44.1 billion, up 69% from a year ago and up 12% sequentially. Data Center revenue for the first quarter was $39.1 billion, up 73% from a year ago and up 10% sequentially. The strong year-on-year and sequential growth was driven by demand for our accelerated computing platform used for large language models, recommendation engines, and generative and agentic AI applications. We saw our Blackwell architecture ramp expand to all customer categories, while large cloud service providers remained our largest at just under 50% of Data Center revenue. Data Center compute revenue was $34.2 billion, up 76% from a year ago and up 5% sequentially. Networking revenue was $5.0 billion, up 56% from a year ago and up 64% sequentially, driven by the growth of NVLink compute fabric in our GB200 systems and continued adoption of Ethernet for AI solutions at cloud service providers and consumer internet companies. Gaming revenue for the first quarter was a record, up 42% from a year ago and up 48% sequentially, driven by sales of our Blackwell architecture, the fastest ramp in company history. Professional Visualization revenue for the first quarter was up 19% from a year ago and flat sequentially. The increase from a year ago was driven by broader adoption of Ada RTX workstation GPUs, addressing workflows in AI acceleration, real-time graphics rendering and data simulation. Automotive revenue for the first quarter was up 72% from a year ago and down 1% sequentially. The increase from a year ago was driven by sales of our self-driving platforms.",
+          "snapshot": "data/sources/nvda_2025_results.pdf",
+          "snapshot_sha256": "7adc4370281c7185649f3f2d9ef7eb37c34de6de4a8e481bfb45d160410f6d8e"
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 33.149,
+      "role": "verifier",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 33.149,
+      "role": "verifier",
+      "action": "model_output",
+      "detail": {
+        "blocking_issues": [],
+        "notes": [
+          "C1\u2013C6 quotes verified as exact contiguous substrings of the two read pages; amounts, dates, units, periods, and basis (estimated for C1, actual for C3/C5/C6) are consistent with evidence.",
+          "C2 is supported: the 8-K page 2 states the first quarter of fiscal year 2026 ends on April 27, 2025.",
+          "transmission_channels[0] correctly labeled as conditional interpretation and its assumption ('up to approximately $5.5 billion' as upper bound) is entailed by C1's wording.",
+          "Scenarios are unresolved conditional hypotheses at assessment time (composition of reserve difference; potential later shipment of unshipped H20 revenue); magnitudes properly marked not estimable; claim/evidence links valid.",
+          "No stock-price inference appears in the draft; the request to avoid that is satisfied.",
+          "scenarios[1] assumptions lean on licensing outcomes not covered by read passages, but they are explicitly framed as assumptions and low confidence, not reported facts; falsification condition present.",
+          "Minor observation: C6 financial_facts labels 'revenue unable to be shipped' with basis actual, which matches the passage's reported figure; acceptable.",
+          "Uncertainties appropriately note only single pages reviewed."
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 33.149,
+      "role": "verifier",
+      "action": "normalized_finish_envelope",
+      "detail": {
+        "fields": [
+          "blocking_issues",
+          "notes"
+        ]
+      }
+    }
+  ]
+}

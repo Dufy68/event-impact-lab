@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "nvda_2025_8k.pdf",
+    "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf",
+    "sha256": "b25fb3a80890ec240935b7b70e68764d9bf3af0b1f9456b1b01f18e1072faea3",
+    "pages": 3,
+    "publication_date": "2025-04-15",
+    "publication_time_precision": "date_only",
+    "retrieved_at": "2026-11-28T07:41:11.524293+00:00",
+    "scope": "Full PDF archived; page 2 exposed to agents. Retrieval timestamp describes this import, not the historical publication."
+  },
+  {
+    "filename": "amd_2025_8k.pdf",
+    "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000039/0000002488-25-000039.pdf",
+    "sha256": "d4051d593fa98977becae5ed6fdbc20942ca5d9746760e38e49c45b131988042",
+    "pages": 3,
+    "publication_date": "2025-04-16",
+    "publication_time_precision": "date_only",
+    "retrieved_at": "2026-11-28T07:41:11.555942+00:00",
+    "scope": "Full PDF archived; page 2 exposed to agents. Retrieval timestamp describes this import, not the historical publication."
+  },
+  {
+    "filename": "nvda_2022_8k.pdf",
+    "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/8f8f4eb1-7042-47c0-8039-be3a8088099e.pdf",
+    "sha256": "d9f5aae0b93ea0a63a275a0fb16a6e8e02599095c5e3537f79cb50eb180ced42",
+    "pages": 3,
+    "publication_date": "2022-08-31",
+    "publication_time_precision": "date_only",
+    "retrieved_at": "2026-11-28T07:41:11.599908+00:00",
+    "scope": "Full PDF archived; page 2 exposed to agents. Retrieval timestamp describes this import, not the historical publication."
+  },
+  {
+    "filename": "nvda_2025_results.pdf",
+    "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/Q126/Q1FY26-CFO-Commentary.pdf",
+    "sha256": "7adc4370281c7185649f3f2d9ef7eb37c34de6de4a8e481bfb45d160410f6d8e",
+    "pages": 9,
+    "publication_date": "2025-05-28",
+    "publication_time_precision": "date_only",
+    "retrieved_at": "2026-11-28T07:41:11.618375+00:00",
+    "scope": "Full PDF archived; page 2 exposed to agents. Retrieval timestamp describes this import, not the historical publication."
+  }
+]

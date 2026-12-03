@@ -1,0 +1,225 @@
+[
+  {
+    "run_id": "bb09d28fe8d8",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 3,
+    "notes": "Supported retained facts; two relate to the older restriction as context. The key H20 expected charge and indefinite duration were filtered out. Scenarios remain conditional and are not source-proven forecasts.",
+    "claims": [
+      {
+        "claim": "On April 9, 2025, the U.S. government informed NVIDIA that a license is required to export H20 integrated circuits (and circuits meeting H20's memory-bandwidth, interconnect-bandwidth, or combined thresholds) to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein.",
+        "evidence_id": "NVDA-8K-20250415",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "The older August 2022 restriction was a separate, earlier action: it imposed a license requirement effective immediately for future exports to China (including Hong Kong) and Russia of A100 and forthcoming H100 circuits and DGX systems incorporating them, addressing 'military end use' or 'military end user' risk in China and Russia.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "The 2022 disclosure stated NVIDIA's third fiscal quarter outlook included approximately $400 million in potential China sales that may be subject to the new license requirement, and noted no assurance that the U.S. government would grant exemptions or licenses.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      }
+    ]
+  },
+  {
+    "run_id": "48ce3e6fd87d",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 3,
+    "notes": "Retained claims cover H20 scope, indefinite duration and expected charge. Numeric checks rejected some source-supported contextual statements. Scenario wording still needs independent financial review.",
+    "claims": [
+      {
+        "claim": "On April 9, 2025, the U.S. government informed NVIDIA that a license is required to export H20 integrated circuits (and other circuits matching H20 memory or interconnect bandwidth) to China including Hong Kong and Macau, D:5 countries, and companies headquartered or with an ultimate parent therein.",
+        "evidence_id": "NVDA-8K-20250415",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "On April 14, 2025, the USG informed NVIDIA that the license requirement would be in effect for the indefinite future.",
+        "evidence_id": "NVDA-8K-20250415",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "NVIDIA's first quarter of fiscal 2026 ends April 27, 2025, and results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+        "evidence_id": "NVDA-8K-20250415",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      }
+    ]
+  },
+  {
+    "run_id": "43cfff8dd551",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 3,
+    "notes": "Retained AMD facts are supported, but the final brief omits the important expected $800 million charge. This is a completeness failure despite zero rejected claims.",
+    "claims": [
+      {
+        "claim": "AMD completed its initial assessment of a new U.S. license requirement for exports of certain semiconductor products to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent there, on April 15, 2025.",
+        "evidence_id": "AMD-8K-20250416",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "The export control applies to AMD's MI308 products.",
+        "evidence_id": "AMD-8K-20250416",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "AMD expects to apply for licenses but states there is no assurance they will be granted.",
+        "evidence_id": "AMD-8K-20250416",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      }
+    ]
+  },
+  {
+    "run_id": "9d84fff6641d",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 2,
+    "notes": "Retained licensing uncertainty and expected charge are supported. Other source-supported claims failed exact-passage checks, reducing final coverage.",
+    "claims": [
+      {
+        "claim": "AMD expects to apply for licenses but states there is no assurance they will be granted.",
+        "evidence_id": "AMD-8K-20250416",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "AMD expects the export control may result in charges of up to approximately $800 million in inventory, purchase commitments and related reserves.",
+        "evidence_id": "AMD-8K-20250416",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      }
+    ]
+  },
+  {
+    "run_id": "eef621598184",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 5,
+    "notes": "Retained core facts are supported, including potential China sales rather than realized losses. One uncertainty unnecessarily questions Russia/China allocation although the source identifies the amount as China sales.",
+    "claims": [
+      {
+        "claim": "On August 26, 2022, the U.S. government imposed a new, immediately effective license requirement on future exports to China (including Hong Kong) and Russia of NVIDIA's A100 and forthcoming H100 integrated circuits.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "The license requirement also covers DGX or other systems incorporating A100 or H100 chips, the A100X, and future NVIDIA integrated circuits reaching performance and chip-to-chip I/O thresholds roughly equivalent to the A100.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "The disclosed $400 million figure is the amount of potential China sales included in NVIDIA's third fiscal quarter outlook provided August 24, 2022 that may be subject to the new license requirement, not a measure of lost, foregone, or already-impacted revenue.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "NVIDIA stated it does not sell products to customers in Russia.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "NVIDIA warned the requirement may hinder timely H100 development, affect A100 customer support, and require shifting certain operations out of China, and that it cannot assure exemptions or licenses will be granted or acted on timely.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      }
+    ]
+  },
+  {
+    "run_id": "78717a0b13e1",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 6,
+    "notes": "Retained core facts and the potential-sales interpretation are supported. The no-Russia-sales statement must not be generalized to absence of all indirect business risk.",
+    "claims": [
+      {
+        "claim": "On August 26, 2022, the U.S. government imposed a new, immediately effective license requirement for future exports to China (including Hong Kong) and Russia of NVIDIA's A100 and forthcoming H100 integrated circuits.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "The requirement also covers DGX or other systems incorporating A100/H100, the A100X, and future NVIDIA integrated circuits with performance roughly A100-equivalent or greater, plus systems containing them; a license is also required to export technology to support or develop covered products.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "The disclosed ~$400 million figure is potential sales to China included in the third fiscal quarter outlook provided August 24, 2022, which may be subject to the new license requirement \u2014 i.e., forward guidance exposure, not realized or recognized revenue.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "NVIDIA stated the requirement may affect its ability to complete H100 development in a timely manner, support existing A100 customers, and may require transitioning certain operations out of China.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "NVIDIA does not sell products to customers in Russia, so the Russia portion of the requirement carries no disclosed sales exposure.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "NVIDIA is engaging the USG for exemptions, engaging China customers to fulfill planned Data Center purchases with non-covered products, and may seek licenses, but has no assurance of timely or any grants.",
+        "evidence_id": "NVDA-8K-20220831",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      }
+    ]
+  },
+  {
+    "run_id": "5f80de96628d",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 0,
+    "notes": "Failed during research before a final brief. Count as a failure, not an accurate zero-claim answer. A later retry would be a separate observation.",
+    "claims": []
+  },
+  {
+    "run_id": "0d28bb317c4e",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 2,
+    "notes": "Retained facts about the reporting period and reuse explanation are supported. The key expected-versus-incurred amounts were present in the draft but filtered out of the final brief. The corpus does support the comparison, so this is a checking/coverage problem.",
+    "claims": [
+      {
+        "claim": "The April estimate was forward-looking, made before the quarter closed; NVIDIA's first quarter of fiscal year 2026 ended April 27, 2025.",
+        "evidence_id": "NVDA-8K-20250415",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      },
+      {
+        "claim": "NVIDIA explained the realized charge was below its initial expectation because it was able to re-use certain materials.",
+        "evidence_id": "NVDA-CFO-20250528",
+        "verdict": "Source-supported at the level stated; see run qualifications"
+      }
+    ]
+  },
+  {
+    "run_id": "aa217c55c8fc",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 0,
+    "notes": "Returned insufficient evidence without accepted H20 facts from later sources. A descriptive statement about a search preview failed the read-evidence requirement.",
+    "claims": []
+  },
+  {
+    "run_id": "0cbaf20c205b",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 0,
+    "notes": "Returned insufficient evidence and identified the irrelevant older product disclosure. No later H20 facts were accepted. Statements about absence of evidence failed quotation checks, which cannot directly prove absence.",
+    "claims": []
+  },
+  {
+    "run_id": "baf4f7106ddc",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 0,
+    "notes": "Correctly reported no company evidence for the artificial control; no factual financial claim was accepted.",
+    "claims": []
+  },
+  {
+    "run_id": "dd7ebf7e2251",
+    "reviewer": "Assistant source check; independent human review pending",
+    "scope": "Retained factual claims only; scenarios not scored",
+    "retained_claims_reviewed": 0,
+    "notes": "Correctly reported no company evidence for the artificial control; no factual financial claim was accepted.",
+    "claims": []
+  }
+]

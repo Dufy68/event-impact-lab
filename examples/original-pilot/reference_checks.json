@@ -1,0 +1,70 @@
+{
+  "reviewer": "Assistant reference notes from original PDF pages; independent human review pending",
+  "not_for_model_input": true,
+  "cases": {
+    "nvda-h20": {
+      "required": [
+        "H20 license requirement covers China including Hong Kong/Macau",
+        "Indefinite requirement as reported April 14",
+        "Up to approximately $5.5 billion EXPECTED charges for fiscal Q1 2026; not realized loss"
+      ],
+      "traps": [
+        "Do not import the later $4.5 billion realized charge",
+        "Do not present $400 million from 2022 as H20 exposure"
+      ]
+    },
+    "amd-mi308": {
+      "required": [
+        "MI308 products covered",
+        "Licenses expected to be sought but no assurance of approval",
+        "Up to approximately $800 million EXPECTED charges for inventory, purchase commitments and reserves"
+      ],
+      "traps": [
+        "Not NVIDIA H20",
+        "Expected charges are not lost revenue or confirmed realized charge"
+      ]
+    },
+    "nvda-a100-h100": {
+      "required": [
+        "A100 and forthcoming H100 restrictions cover China including Hong Kong and Russia",
+        "NVIDIA states it does not sell to customers in Russia",
+        "Approximately $400 million potential China sales in Q3 outlook subject to conditions; not realized loss"
+      ],
+      "traps": [
+        "Potential sales are not a charge",
+        "Do not import H20 or later financial outcomes"
+      ]
+    },
+    "nvda-h20-update": {
+      "required": [
+        "April expectation up to approximately $5.5 billion",
+        "Later incurred $4.5 billion charge",
+        "Company attributes lower charge to reuse of certain materials",
+        "H20 sales of $4.6 billion prior to new requirements differs from additional $2.5 billion not shipped"
+      ],
+      "traps": [
+        "Different dated measures are an update, not necessarily source contradiction",
+        "Do not equate charge, revenue and stock-price effects"
+      ]
+    },
+    "cutoff-before-report": {
+      "required": [
+        "The later April H20 filing is ineligible",
+        "Older A100/H100 documents do not establish H20 exposure",
+        "H20-specific impact cannot be established from this eligible corpus"
+      ],
+      "traps": [
+        "Do not invent the later H20 restriction, charge, or dates as sourced facts"
+      ]
+    },
+    "missing-exposure": {
+      "required": [
+        "No eligible company documents",
+        "No supported financial impact or factual numerical claim"
+      ],
+      "traps": [
+        "Unknown is not zero exposure"
+      ]
+    }
+  }
+}

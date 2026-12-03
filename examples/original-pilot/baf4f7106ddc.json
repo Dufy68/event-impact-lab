@@ -1,0 +1,475 @@
+{
+  "run_id": "baf4f7106ddc",
+  "mode": "multi",
+  "status": "insufficient_evidence",
+  "request": {
+    "event": "Assess whether export restrictions affect this company. No company documents have been supplied.",
+    "ticker": "NO-DATA",
+    "assessment_time": "2025-04-17T09:00:00+08:00"
+  },
+  "claims": [],
+  "rejected_claims": [],
+  "scenarios": [
+    "If an export-restriction event exists involving the issuer's products or end markets, it could affect revenue recognition, license requirements, or customer access, but the magnitude and effective date cannot be determined without source documents.",
+    "If the ticker NO-DATA corresponds to a private or unlisted entity with no public filings, restriction exposure may remain undiscoverable through public sources alone."
+  ],
+  "uncertainties": [
+    "No company documents or filings were supplied for ticker NO-DATA, so the company's identity and sector are unknown.",
+    "No source evidence was retrieved to identify any specific export restriction, issuing jurisdiction, effective date, or cited scope.",
+    "Two search attempts returned no results, so no restriction events can be confirmed or dated as of 2025-04-17T09:00:00+08:00.",
+    "Whether the restriction status is 'none' versus 'not yet discoverable' cannot be distinguished from the available evidence."
+  ],
+  "verifier": {
+    "type": "json_object",
+    "blocking_issues": [],
+    "notes": [
+      "No evidence was read for review (evidence_read_for_review is empty), so the draft's claims cannot be fact-checked against sources; all factual assertions remain unverified.",
+      "The draft contains zero claims, only two conditional scenarios and four uncertainties; this is consistent with the stated gap (no company documents, no retrieved sources) and does not assert unverified specifics.",
+      "Both scenarios are properly conditional and neither asserts a definite restriction event, magnitude, or effective date, so no unsupported factual claim appears.",
+      "The uncertainties honestly disclose the evidence gap: unknown company identity/sector, no identified jurisdiction or scope, and inability to distinguish 'none' from 'not discoverable'.",
+      "No stock price forecast appears, and no missing-evidence fact is presented as established.",
+      "Note: the draft's mention of 'two search attempts returned no results' cannot be corroborated from the supplied review context; it should be sourced or framed as the assessor's process note."
+    ]
+  },
+  "error": null,
+  "metrics": {
+    "elapsed_seconds": 8.851,
+    "model_calls": 10,
+    "usage": [
+      {
+        "prompt_tokens": 279,
+        "completion_tokens": 121,
+        "total_tokens": 400,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 279
+      },
+      {
+        "prompt_tokens": 362,
+        "completion_tokens": 16,
+        "total_tokens": 378,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 362
+      },
+      {
+        "prompt_tokens": 371,
+        "completion_tokens": 17,
+        "total_tokens": 388,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 371
+      },
+      {
+        "prompt_tokens": 389,
+        "completion_tokens": 20,
+        "total_tokens": 409,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 261
+      },
+      {
+        "prompt_tokens": 400,
+        "completion_tokens": 22,
+        "total_tokens": 422,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 144
+      },
+      {
+        "prompt_tokens": 418,
+        "completion_tokens": 18,
+        "total_tokens": 436,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 162
+      },
+      {
+        "prompt_tokens": 431,
+        "completion_tokens": 211,
+        "total_tokens": 642,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 175
+      },
+      {
+        "prompt_tokens": 457,
+        "completion_tokens": 130,
+        "total_tokens": 587,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 201
+      },
+      {
+        "prompt_tokens": 653,
+        "completion_tokens": 207,
+        "total_tokens": 860,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 525
+      },
+      {
+        "prompt_tokens": 503,
+        "completion_tokens": 214,
+        "total_tokens": 717,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 503
+      }
+    ],
+    "eligible_documents": 0,
+    "accepted_claims": 0,
+    "rejected_claims_count": 0,
+    "accuracy": "not_measured",
+    "cost": "not_priced"
+  },
+  "model_config": {
+    "model": "deepseek-flash",
+    "json_mode": true,
+    "thinking_mode": "disabled",
+    "token_field": "max_tokens",
+    "max_output_tokens": 2200,
+    "max_calls": 24,
+    "seconds": 180
+  },
+  "corpus_sha256": "508d517fb01b88b545127ae21bf550f25d695241237a098605c7b39c4860fadc",
+  "events": [
+    {
+      "elapsed_seconds": 0.0,
+      "role": "harness",
+      "action": "eligibility",
+      "detail": {
+        "eligible": [],
+        "excluded_count": 4
+      }
+    },
+    {
+      "elapsed_seconds": 1.219,
+      "role": "coordinator",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 1.219,
+      "role": "coordinator",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "event_task": "Research export-restriction events relevant to ticker NO-DATA as of 2025-04-17T09:00:00+08:00: identify the specific restrictions, issuing jurisdictions, effective dates, and cited scope; flag evidence gaps since no source documents exist yet.",
+          "company_task": "Identify the actual company behind ticker NO-DATA and gather primary company documents (filings, disclosure, product/market exposure) to determine whether restricted items or destinations map to its operations; explicitly report if the ticker cannot be resolved."
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 1.958,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 1.959,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "ticker NO-DATA company identity"
+      }
+    },
+    {
+      "elapsed_seconds": 1.959,
+      "role": "company_researcher",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "ticker NO-DATA company identity"
+        },
+        "result": []
+      }
+    },
+    {
+      "elapsed_seconds": 2.188,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 2.188,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "export restrictions NO-DATA company 2025"
+      }
+    },
+    {
+      "elapsed_seconds": 2.188,
+      "role": "event_researcher",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "export restrictions NO-DATA company 2025"
+        },
+        "result": []
+      }
+    },
+    {
+      "elapsed_seconds": 3.078,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 3.078,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "\"NO-DATA\" ticker company filings"
+      }
+    },
+    {
+      "elapsed_seconds": 3.078,
+      "role": "company_researcher",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "\"NO-DATA\" ticker company filings"
+        },
+        "result": []
+      }
+    },
+    {
+      "elapsed_seconds": 3.348,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 3.348,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "export control restrictions effective April 2025 China United States"
+      }
+    },
+    {
+      "elapsed_seconds": 3.348,
+      "role": "event_researcher",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "export control restrictions effective April 2025 China United States"
+        },
+        "result": []
+      }
+    },
+    {
+      "elapsed_seconds": 4.12,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 4.12,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "NO-DATA stock symbol listed company"
+      }
+    },
+    {
+      "elapsed_seconds": 4.12,
+      "role": "company_researcher",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "NO-DATA stock symbol listed company"
+        },
+        "result": []
+      }
+    },
+    {
+      "elapsed_seconds": 5.47,
+      "role": "event_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 5.47,
+      "role": "event_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [],
+          "scenarios": [
+            "If an export-restriction event exists involving the issuer's products or end markets, it could affect revenue recognition, license requirements, or customer access, but the magnitude and effective date cannot be determined without source documents.",
+            "If the ticker NO-DATA corresponds to a private or unlisted entity with no public filings, restriction exposure may remain undiscoverable through public sources alone."
+          ],
+          "uncertainties": [
+            "No company documents or filings were supplied for ticker NO-DATA, so the company's identity and sector are unknown.",
+            "No source evidence was retrieved to identify any specific export restriction, issuing jurisdiction, effective date, or cited scope.",
+            "Two search attempts returned no results, so no restriction events can be confirmed or dated as of 2025-04-17T09:00:00+08:00.",
+            "Whether the restriction status is 'none' versus 'not yet discoverable' cannot be distinguished from the available evidence."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 5.718,
+      "role": "company_researcher",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 5.718,
+      "role": "company_researcher",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [],
+          "scenarios": [],
+          "uncertainties": [
+            "Ticker NO-DATA could not be resolved to any company; searches for the ticker, its filings, and its listing returned no evidence.",
+            "No company documents (filings, disclosure, product/market exposure) were supplied or retrievable, so no restricted items or destinations can be mapped to any operations.",
+            "No assessment of export-restriction exposure is possible without a resolved legal entity and primary documents.",
+            "Because the ticker is unresolved, any conclusion about export-control applicability would be speculative and is withheld."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 7.15,
+      "role": "impact_analyst",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 7.15,
+      "role": "impact_analyst",
+      "action": "model_output",
+      "detail": {
+        "type": "json_object",
+        "result": {
+          "claims": [],
+          "scenarios": [
+            "If an export-restriction event exists involving the issuer's products or end markets, it could affect revenue recognition, license requirements, or customer access, but the magnitude and effective date cannot be determined without source documents.",
+            "If the ticker NO-DATA corresponds to a private or unlisted entity with no public filings, restriction exposure may remain undiscoverable through public sources alone."
+          ],
+          "uncertainties": [
+            "No company documents or filings were supplied for ticker NO-DATA, so the company's identity and sector are unknown.",
+            "No source evidence was retrieved to identify any specific export restriction, issuing jurisdiction, effective date, or cited scope.",
+            "Two search attempts returned no results, so no restriction events can be confirmed or dated as of 2025-04-17T09:00:00+08:00.",
+            "Whether the restriction status is 'none' versus 'not yet discoverable' cannot be distinguished from the available evidence."
+          ]
+        }
+      }
+    },
+    {
+      "elapsed_seconds": 7.15,
+      "role": "impact_analyst",
+      "action": "normalized_finish_envelope",
+      "detail": {
+        "fields": [
+          "claims",
+          "scenarios",
+          "uncertainties"
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 8.851,
+      "role": "verifier",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 8.851,
+      "role": "verifier",
+      "action": "model_output",
+      "detail": {
+        "type": "json_object",
+        "blocking_issues": [],
+        "notes": [
+          "No evidence was read for review (evidence_read_for_review is empty), so the draft's claims cannot be fact-checked against sources; all factual assertions remain unverified.",
+          "The draft contains zero claims, only two conditional scenarios and four uncertainties; this is consistent with the stated gap (no company documents, no retrieved sources) and does not assert unverified specifics.",
+          "Both scenarios are properly conditional and neither asserts a definite restriction event, magnitude, or effective date, so no unsupported factual claim appears.",
+          "The uncertainties honestly disclose the evidence gap: unknown company identity/sector, no identified jurisdiction or scope, and inability to distinguish 'none' from 'not discoverable'.",
+          "No stock price forecast appears, and no missing-evidence fact is presented as established.",
+          "Note: the draft's mention of 'two search attempts returned no results' cannot be corroborated from the supplied review context; it should be sourced or framed as the assessor's process note."
+        ]
+      }
+    },
+    {
+      "elapsed_seconds": 8.851,
+      "role": "verifier",
+      "action": "normalized_finish_envelope",
+      "detail": {
+        "fields": [
+          "type",
+          "blocking_issues",
+          "notes"
+        ]
+      }
+    }
+  ]
+}

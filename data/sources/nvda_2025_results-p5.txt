@@ -1,0 +1,30 @@
+accordance with GAAP, and the company’s non-GAAP measures may be different from non-GAAP 
+measures used by other companies.
+Certain statements in this CFO Commentary including, but not limited to, statements as to: the impact of H20 export 
+licensing requirements; expected cash taxes in the second quarter; expectations with respect to growth, performance and 
+benefits of our products, services, and technologies, including Blackwell, and related trends and drivers; expectations with 
+respect to supply and demand for our products, services, and technologies, including Blackwell, and related matters 
+including inventory, production and distribution; expectations with respect to NVIDIA’s third party arrangements, including 
+with its collaborators and partners; expectations with respect to technology developments and related trends and drivers; 
+our financial and business outlook for the second quarter of fiscal 2026 and beyond; projected market growth and trends; 
+expectations with respect to AI and related industries; and other statements that are not historical facts are forward-
+looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the 
+Securities Exchange Act of 1934, as amended, which are subject to the “safe harbor” created by those sections based on 
+management’s beliefs and assumptions and on information currently available to management and are subject to risks and 
+uncertainties that could cause results to be materially different than expectations. Important factors that could cause 
+actual results to differ materially include: global economic and political conditions; our reliance on third parties to 
+manufacture, assemble, package and test our products; the impact of technological development and competition; 
+development of new products and technologies or enhancements to our existing product and technologies; market 
+acceptance of our products or our partners’ products; design, manufacturing or software defects; changes in consumer 
+preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of our products or 
+technologies when integrated into systems; and changes in applicable laws and regulations, as well as other factors detailed 
+from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, 
+but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q. Copies of reports filed with the SEC 
+are posted on the company’s website and are available from NVIDIA without charge. These forward-looking statements are 
+not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA 
+disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.
+###
+© 2025 NVIDIA Corporation. All rights reserved. NVIDIA and the NVIDIA logo are trademarks and/or registered trademarks 
+of NVIDIA Corporation in the U.S. and/or other countries. Other company and product names may be trademarks of the 
+respective companies with which they are associated. Features, pricing, availability, and specifications are subject to change 
+without notice.

@@ -1,0 +1,42 @@
+Revenue by Market Platform
+($ in millions) Q1 FY26 Q4 FY25 Q1 FY25 Q/Q Y/Y
+Data Center $39,112 $35,580 $22,563  10 %  73 %
+Compute 34,155 32,556 19,392  5 %  76 %
+Networking 4,957 3,024 3,171  64 %  56 %
+Gaming 3,763 2,544 2,647  48 %  42 %
+Professional Visualization 509 511 427  —  19 %
+Automotive 567 570 329  (1) %  72 %
+OEM and Other 111 126 78  (12) %  42 %
+Total $44,062 $39,331 $26,044  12 %  69 %
+We specialize in markets where our computing platforms can provide tremendous acceleration for 
+applications. These platforms incorporate processors, interconnects, software, algorithms, systems, 
+and services to deliver unique value. Our platforms address four large markets where our expertise is 
+critical: Data Center, Gaming, Professional Visualization, and Automotive.
+On April 9, 2025, we were informed by the U.S. government that a license is required for exports of 
+our H20 products into the China market. As a result of these new requirements, we incurred a $4.5 
+billion charge in the first quarter of fiscal 2026 associated with H20 excess inventory and purchase 
+obligations as the demand for H20 diminished. The $4.5 billion charge was less than what we initially 
+anticipated as we were able to re-use certain materials. Sales of our H20 products were $4.6 billion 
+for the first quarter of fiscal 2026 prior to the new export licensing requirements. We were unable to 
+ship an additional $2.5 billion of H20 revenue in the first quarter. 
+GAAP gross margin was 60.5%, and GAAP diluted earnings per share was $0.76.  Excluding the $4.5 
+billion charge and related tax impact, first quarter non-GAAP gross margin would have been 71.3% 
+and non-GAAP diluted earnings per share would have been $0.96.
+Revenue
+Revenue for the first quarter was $44.1 billion, up 69% from a year ago and up 12% sequentially. 
+Data Center revenue for the first quarter was $39.1 billion, up 73% from a year ago and up 10% 
+sequentially. The strong year-on-year and sequential growth was driven by demand for our 
+accelerated computing platform used for large language models, recommendation engines, and 
+generative and agentic AI applications. We saw our Blackwell architecture ramp expand to all 
+customer categories, while large cloud service providers remained our largest at just under 50% of 
+Data Center revenue. Data Center compute revenue was $34.2 billion, up 76% from a year ago and up 
+5% sequentially. Networking revenue was $5.0 billion, up 56% from a year ago and up 64% 
+sequentially, driven by the growth of NVLink compute fabric in our GB200 systems and continued 
+adoption of Ethernet for AI solutions at cloud service providers and consumer internet companies.
+Gaming revenue for the first quarter was a record, up 42% from a year ago and up 48% sequentially, 
+driven by sales of our Blackwell architecture, the fastest ramp in company history.
+Professional Visualization revenue for the first quarter was up 19% from a year ago and flat 
+sequentially. The increase from a year ago was driven by broader adoption of Ada RTX workstation 
+GPUs, addressing workflows in AI acceleration, real-time graphics rendering and data simulation.
+Automotive revenue for the first quarter was up 72% from a year ago and down 1% sequentially. The 
+increase from a year ago was driven by sales of our self-driving platforms.

@@ -1,0 +1,244 @@
+{
+  "run_id": "dd7ebf7e2251",
+  "mode": "single",
+  "status": "insufficient_evidence",
+  "request": {
+    "event": "Assess whether export restrictions affect this company. No company documents have been supplied.",
+    "ticker": "NO-DATA",
+    "assessment_time": "2025-04-17T09:00:00+08:00"
+  },
+  "claims": [],
+  "rejected_claims": [],
+  "scenarios": [
+    "If the company exports controlled goods or relies on imported restricted inputs, then export restrictions could raise compliance costs, delay shipments, or require supplier substitution.",
+    "If the company's products or markets fall outside the scope of applicable export controls, then direct operational impact may be limited, but indirect effects through customers or suppliers could still occur."
+  ],
+  "uncertainties": [
+    "No company documents were supplied, so the company's identity, sector, products, and export footprint are unknown.",
+    "No eligible local evidence was retrieved (three searches returned empty results), so no factual claims about export restrictions can be cited.",
+    "Applicable jurisdictions, control lists, and licensing regimes relevant to this company are unknown.",
+    "Whether the company is a direct exporter, an importer of restricted inputs, or only indirectly exposed cannot be determined from available evidence."
+  ],
+  "verifier": null,
+  "error": null,
+  "metrics": {
+    "elapsed_seconds": 5.604,
+    "model_calls": 5,
+    "usage": [
+      {
+        "prompt_tokens": 323,
+        "completion_tokens": 40,
+        "total_tokens": 363,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 195
+      },
+      {
+        "prompt_tokens": 399,
+        "completion_tokens": 16,
+        "total_tokens": 415,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 143
+      },
+      {
+        "prompt_tokens": 427,
+        "completion_tokens": 21,
+        "total_tokens": 448,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 171
+      },
+      {
+        "prompt_tokens": 457,
+        "completion_tokens": 17,
+        "total_tokens": 474,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 201
+      },
+      {
+        "prompt_tokens": 483,
+        "completion_tokens": 185,
+        "total_tokens": 668,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 227
+      }
+    ],
+    "eligible_documents": 0,
+    "accepted_claims": 0,
+    "rejected_claims_count": 0,
+    "accuracy": "not_measured",
+    "cost": "not_priced"
+  },
+  "model_config": {
+    "model": "deepseek-flash",
+    "json_mode": true,
+    "thinking_mode": "disabled",
+    "token_field": "max_tokens",
+    "max_output_tokens": 2200,
+    "max_calls": 24,
+    "seconds": 180
+  },
+  "corpus_sha256": "508d517fb01b88b545127ae21bf550f25d695241237a098605c7b39c4860fadc",
+  "events": [
+    {
+      "elapsed_seconds": 0.0,
+      "role": "harness",
+      "action": "eligibility",
+      "detail": {
+        "eligible": [],
+        "excluded_count": 4
+      }
+    },
+    {
+      "elapsed_seconds": 1.165,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 1.165,
+      "role": "single_agent",
+      "action": "invalid_model_json",
+      "detail": {
+        "error": "Extra data: line 3 column 1 (char 79)",
+        "final_content": "{\"action\":\"search\",\"query\":\"export restrictions impact company supply chain\"}\n\n{\"type\":\"json_object\"}{\"action\":\"search\",\"query\":\"export controls impact on companies supply chain 2025\"}"
+      }
+    },
+    {
+      "elapsed_seconds": 2.054,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 2.054,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "export restrictions company impact assessment manufacturing supply chain"
+      }
+    },
+    {
+      "elapsed_seconds": 2.055,
+      "role": "single_agent",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "export restrictions company impact assessment manufacturing supply chain"
+        },
+        "result": []
+      }
+    },
+    {
+      "elapsed_seconds": 3.216,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 3.216,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "export controls restrictions effects on firms compliance costs supply chain"
+      }
+    },
+    {
+      "elapsed_seconds": 3.216,
+      "role": "single_agent",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "export controls restrictions effects on firms compliance costs supply chain"
+        },
+        "result": []
+      }
+    },
+    {
+      "elapsed_seconds": 3.885,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 3.885,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "search",
+        "query": "export restrictions impact assessment evidence brief"
+      }
+    },
+    {
+      "elapsed_seconds": 3.885,
+      "role": "single_agent",
+      "action": "search",
+      "detail": {
+        "arguments": {
+          "action": "search",
+          "query": "export restrictions impact assessment evidence brief"
+        },
+        "result": []
+      }
+    },
+    {
+      "elapsed_seconds": 5.604,
+      "role": "single_agent",
+      "action": "provider_response",
+      "detail": {
+        "model": "deepseek-flash",
+        "finish_reason": "stop"
+      }
+    },
+    {
+      "elapsed_seconds": 5.604,
+      "role": "single_agent",
+      "action": "model_output",
+      "detail": {
+        "action": "finish",
+        "result": {
+          "claims": [],
+          "scenarios": [
+            "If the company exports controlled goods or relies on imported restricted inputs, then export restrictions could raise compliance costs, delay shipments, or require supplier substitution.",
+            "If the company's products or markets fall outside the scope of applicable export controls, then direct operational impact may be limited, but indirect effects through customers or suppliers could still occur."
+          ],
+          "uncertainties": [
+            "No company documents were supplied, so the company's identity, sector, products, and export footprint are unknown.",
+            "No eligible local evidence was retrieved (three searches returned empty results), so no factual claims about export restrictions can be cited.",
+            "Applicable jurisdictions, control lists, and licensing regimes relevant to this company are unknown.",
+            "Whether the company is a direct exporter, an importer of restricted inputs, or only indirectly exposed cannot be determined from available evidence."
+          ]
+        }
+      }
+    }
+  ]
+}
